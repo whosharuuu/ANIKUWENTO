@@ -1,0 +1,466 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Arial,73,&H00FFFFFF,&H00FFFFFF,&H001D1220,&H550D0819,-1,0,0,0,100,100,0,0,1,5,2,2,72,72,345,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.29,Main,,0,0,0,,{\1c&H00E0FF&}Tatlong{\1c&HFFFFFF&} taon nang
+Dialogue: 0,0:00:00.29,0:00:00.32,Main,,0,0,0,,Tatlong taon nang
+Dialogue: 0,0:00:00.32,0:00:00.52,Main,,0,0,0,,Tatlong {\1c&H00E0FF&}taon{\1c&HFFFFFF&} nang
+Dialogue: 0,0:00:00.52,0:00:00.58,Main,,0,0,0,,Tatlong taon nang
+Dialogue: 0,0:00:00.58,0:00:00.64,Main,,0,0,0,,Tatlong taon {\1c&H00E0FF&}nang{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.64,0:00:00.65,Main,,0,0,0,,Tatlong taon nang
+Dialogue: 0,0:00:00.65,0:00:00.90,Main,,0,0,0,,{\1c&H00E0FF&}patay{\1c&HFFFFFF&} si Lolo.
+Dialogue: 0,0:00:00.90,0:00:00.97,Main,,0,0,0,,patay si Lolo.
+Dialogue: 0,0:00:00.97,0:00:01.06,Main,,0,0,0,,patay {\1c&H00E0FF&}si{\1c&HFFFFFF&} Lolo.
+Dialogue: 0,0:00:01.06,0:00:01.10,Main,,0,0,0,,patay si Lolo.
+Dialogue: 0,0:00:01.10,0:00:01.42,Main,,0,0,0,,patay si {\1c&H00E0FF&}Lolo.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.42,0:00:01.47,Main,,0,0,0,,patay si Lolo.
+Dialogue: 0,0:00:01.47,0:00:01.71,Main,,0,0,0,,{\1c&H00E0FF&}Pero{\1c&HFFFFFF&} kahapon,\Nsumulat siya.
+Dialogue: 0,0:00:01.71,0:00:01.77,Main,,0,0,0,,Pero kahapon,\Nsumulat siya.
+Dialogue: 0,0:00:01.77,0:00:02.35,Main,,0,0,0,,Pero {\1c&H00E0FF&}kahapon,{\1c&HFFFFFF&}\Nsumulat siya.
+Dialogue: 0,0:00:02.35,0:00:02.45,Main,,0,0,0,,Pero kahapon,\Nsumulat siya.
+Dialogue: 0,0:00:02.45,0:00:02.74,Main,,0,0,0,,Pero kahapon, {\1c&H00E0FF&}\Nsumulat{\1c&HFFFFFF&} siya.
+Dialogue: 0,0:00:02.74,0:00:02.81,Main,,0,0,0,,Pero kahapon,\Nsumulat siya.
+Dialogue: 0,0:00:02.81,0:00:03.32,Main,,0,0,0,,Pero kahapon,\Nsumulat {\1c&H00E0FF&}siya.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.32,0:00:03.53,Main,,0,0,0,,Pero kahapon,\Nsumulat siya.
+Dialogue: 0,0:00:03.64,0:00:03.88,Main,,0,0,0,,{\1c&H00E0FF&}Tuwing{\1c&HFFFFFF&} Lunes,
+Dialogue: 0,0:00:03.88,0:00:03.92,Main,,0,0,0,,Tuwing Lunes,
+Dialogue: 0,0:00:03.92,0:00:04.52,Main,,0,0,0,,Tuwing {\1c&H00E0FF&}Lunes,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.52,0:00:04.60,Main,,0,0,0,,Tuwing Lunes,
+Dialogue: 0,0:00:04.60,0:00:04.68,Main,,0,0,0,,{\1c&H00E0FF&}may{\1c&HFFFFFF&} sulat sa gate
+Dialogue: 0,0:00:04.68,0:00:04.76,Main,,0,0,0,,may sulat sa gate
+Dialogue: 0,0:00:04.76,0:00:05.08,Main,,0,0,0,,may {\1c&H00E0FF&}sulat{\1c&HFFFFFF&} sa gate
+Dialogue: 0,0:00:05.08,0:00:05.16,Main,,0,0,0,,may sulat sa gate
+Dialogue: 0,0:00:05.16,0:00:05.24,Main,,0,0,0,,may sulat {\1c&H00E0FF&}sa{\1c&HFFFFFF&} gate
+Dialogue: 0,0:00:05.24,0:00:05.36,Main,,0,0,0,,may sulat sa gate
+Dialogue: 0,0:00:05.36,0:00:05.48,Main,,0,0,0,,may sulat sa {\1c&H00E0FF&}gate{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.48,0:00:05.56,Main,,0,0,0,,may sulat sa gate
+Dialogue: 0,0:00:05.56,0:00:05.64,Main,,0,0,0,,{\1c&H00E0FF&}ni{\1c&HFFFFFF&} Lola Nena.
+Dialogue: 0,0:00:05.64,0:00:05.68,Main,,0,0,0,,ni Lola Nena.
+Dialogue: 0,0:00:05.68,0:00:05.88,Main,,0,0,0,,ni {\1c&H00E0FF&}Lola{\1c&HFFFFFF&} Nena.
+Dialogue: 0,0:00:05.88,0:00:05.92,Main,,0,0,0,,ni Lola Nena.
+Dialogue: 0,0:00:05.92,0:00:06.48,Main,,0,0,0,,ni Lola {\1c&H00E0FF&}Nena.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.48,0:00:06.68,Main,,0,0,0,,ni Lola Nena.
+Dialogue: 0,0:00:06.68,0:00:07.00,Main,,0,0,0,,{\1c&H00E0FF&}Walang{\1c&HFFFFFF&} pangalan\Nng nagpadala.
+Dialogue: 0,0:00:07.00,0:00:07.05,Main,,0,0,0,,Walang pangalan\Nng nagpadala.
+Dialogue: 0,0:00:07.05,0:00:07.40,Main,,0,0,0,,Walang {\1c&H00E0FF&}pangalan{\1c&HFFFFFF&}\Nng nagpadala.
+Dialogue: 0,0:00:07.40,0:00:07.48,Main,,0,0,0,,Walang pangalan\Nng nagpadala.
+Dialogue: 0,0:00:07.48,0:00:07.56,Main,,0,0,0,,Walang pangalan {\1c&H00E0FF&}\Nng{\1c&HFFFFFF&} nagpadala.
+Dialogue: 0,0:00:07.56,0:00:07.61,Main,,0,0,0,,Walang pangalan\Nng nagpadala.
+Dialogue: 0,0:00:07.61,0:00:08.36,Main,,0,0,0,,Walang pangalan\Nng {\1c&H00E0FF&}nagpadala.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:08.36,0:00:08.44,Main,,0,0,0,,Walang pangalan\Nng nagpadala.
+Dialogue: 0,0:00:08.44,0:00:08.68,Main,,0,0,0,,{\1c&H00E0FF&}Walang{\1c&HFFFFFF&} address.
+Dialogue: 0,0:00:08.68,0:00:08.96,Main,,0,0,0,,Walang address.
+Dialogue: 0,0:00:08.96,0:00:09.56,Main,,0,0,0,,Walang {\1c&H00E0FF&}address.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:09.56,0:00:09.67,Main,,0,0,0,,Walang address.
+Dialogue: 0,0:00:09.67,0:00:09.88,Main,,0,0,0,,{\1c&H00E0FF&}Pero{\1c&HFFFFFF&} iisa ang
+Dialogue: 0,0:00:09.88,0:00:09.92,Main,,0,0,0,,Pero iisa ang
+Dialogue: 0,0:00:09.92,0:00:10.36,Main,,0,0,0,,Pero {\1c&H00E0FF&}iisa{\1c&HFFFFFF&} ang
+Dialogue: 0,0:00:10.36,0:00:10.44,Main,,0,0,0,,Pero iisa ang
+Dialogue: 0,0:00:10.44,0:00:10.60,Main,,0,0,0,,Pero iisa {\1c&H00E0FF&}ang{\1c&HFFFFFF&}
+Dialogue: 0,0:00:10.60,0:00:10.68,Main,,0,0,0,,Pero iisa ang
+Dialogue: 0,0:00:10.68,0:00:11.16,Main,,0,0,0,,{\1c&H00E0FF&}nakasulat{\1c&HFFFFFF&} sa dulo.
+Dialogue: 0,0:00:11.16,0:00:11.24,Main,,0,0,0,,nakasulat sa dulo.
+Dialogue: 0,0:00:11.24,0:00:11.32,Main,,0,0,0,,nakasulat {\1c&H00E0FF&}sa{\1c&HFFFFFF&} dulo.
+Dialogue: 0,0:00:11.32,0:00:11.36,Main,,0,0,0,,nakasulat sa dulo.
+Dialogue: 0,0:00:11.36,0:00:12.04,Main,,0,0,0,,nakasulat sa {\1c&H00E0FF&}dulo.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:12.04,0:00:12.08,Main,,0,0,0,,nakasulat sa dulo.
+Dialogue: 0,0:00:12.08,0:00:13.24,Main,,0,0,0,,{\1c&H00E0FF&}“Nagmamahal,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:13.24,0:00:13.36,Main,,0,0,0,,“Nagmamahal,
+Dialogue: 0,0:00:13.36,0:00:13.48,Main,,0,0,0,,{\1c&H00E0FF&}ang{\1c&HFFFFFF&} asawa mong si Bert.”
+Dialogue: 0,0:00:13.48,0:00:13.60,Main,,0,0,0,,ang asawa mong si Bert.”
+Dialogue: 0,0:00:13.60,0:00:13.96,Main,,0,0,0,,ang {\1c&H00E0FF&}asawa{\1c&HFFFFFF&} mong si Bert.”
+Dialogue: 0,0:00:13.96,0:00:14.08,Main,,0,0,0,,ang asawa mong si Bert.”
+Dialogue: 0,0:00:14.08,0:00:14.20,Main,,0,0,0,,ang asawa {\1c&H00E0FF&}mong{\1c&HFFFFFF&} si Bert.”
+Dialogue: 0,0:00:14.20,0:00:14.28,Main,,0,0,0,,ang asawa mong si Bert.”
+Dialogue: 0,0:00:14.28,0:00:14.44,Main,,0,0,0,,ang asawa mong {\1c&H00E0FF&}si{\1c&HFFFFFF&} Bert.”
+Dialogue: 0,0:00:14.44,0:00:14.57,Main,,0,0,0,,ang asawa mong si Bert.”
+Dialogue: 0,0:00:14.57,0:00:15.24,Main,,0,0,0,,ang asawa mong si {\1c&H00E0FF&}Bert.”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.24,0:00:15.45,Main,,0,0,0,,ang asawa mong si Bert.”
+Dialogue: 0,0:00:15.64,0:00:15.80,Main,,0,0,0,,{\1c&H00E0FF&}Si{\1c&HFFFFFF&} Bert…
+Dialogue: 0,0:00:15.80,0:00:15.96,Main,,0,0,0,,Si Bert…
+Dialogue: 0,0:00:15.96,0:00:16.84,Main,,0,0,0,,Si {\1c&H00E0FF&}Bert…{\1c&HFFFFFF&}
+Dialogue: 0,0:00:16.84,0:00:16.92,Main,,0,0,0,,Si Bert…
+Dialogue: 0,0:00:16.92,0:00:17.00,Main,,0,0,0,,{\1c&H00E0FF&}na{\1c&HFFFFFF&} tatlong taon nang
+Dialogue: 0,0:00:17.00,0:00:17.12,Main,,0,0,0,,na tatlong taon nang
+Dialogue: 0,0:00:17.12,0:00:17.40,Main,,0,0,0,,na {\1c&H00E0FF&}tatlong{\1c&HFFFFFF&} taon nang
+Dialogue: 0,0:00:17.40,0:00:17.44,Main,,0,0,0,,na tatlong taon nang
+Dialogue: 0,0:00:17.44,0:00:17.64,Main,,0,0,0,,na tatlong {\1c&H00E0FF&}taon{\1c&HFFFFFF&} nang
+Dialogue: 0,0:00:17.64,0:00:17.69,Main,,0,0,0,,na tatlong taon nang
+Dialogue: 0,0:00:17.69,0:00:17.80,Main,,0,0,0,,na tatlong taon {\1c&H00E0FF&}nang{\1c&HFFFFFF&}
+Dialogue: 0,0:00:17.80,0:00:17.88,Main,,0,0,0,,na tatlong taon nang
+Dialogue: 0,0:00:17.88,0:00:18.72,Main,,0,0,0,,{\1c&H00E0FF&}nakalibing.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:18.72,0:00:18.93,Main,,0,0,0,,nakalibing.
+Dialogue: 0,0:00:19.00,0:00:19.24,Main,,0,0,0,,{\1c&H00E0FF&}Isang{\1c&HFFFFFF&} umaga,
+Dialogue: 0,0:00:19.24,0:00:19.32,Main,,0,0,0,,Isang umaga,
+Dialogue: 0,0:00:19.32,0:00:19.96,Main,,0,0,0,,Isang {\1c&H00E0FF&}umaga,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:19.96,0:00:20.04,Main,,0,0,0,,Isang umaga,
+Dialogue: 0,0:00:20.04,0:00:20.36,Main,,0,0,0,,{\1c&H00E0FF&}ito{\1c&HFFFFFF&} ang nabasa niya.
+Dialogue: 0,0:00:20.36,0:00:20.44,Main,,0,0,0,,ito ang nabasa niya.
+Dialogue: 0,0:00:20.44,0:00:20.52,Main,,0,0,0,,ito {\1c&H00E0FF&}ang{\1c&HFFFFFF&} nabasa niya.
+Dialogue: 0,0:00:20.52,0:00:20.57,Main,,0,0,0,,ito ang nabasa niya.
+Dialogue: 0,0:00:20.57,0:00:20.92,Main,,0,0,0,,ito ang {\1c&H00E0FF&}nabasa{\1c&HFFFFFF&} niya.
+Dialogue: 0,0:00:20.92,0:00:20.96,Main,,0,0,0,,ito ang nabasa niya.
+Dialogue: 0,0:00:20.96,0:00:21.40,Main,,0,0,0,,ito ang nabasa {\1c&H00E0FF&}niya.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:21.40,0:00:21.61,Main,,0,0,0,,ito ang nabasa niya.
+Dialogue: 0,0:00:21.64,0:00:22.36,Main,,0,0,0,,{\1c&H00E0FF&}“Nena,{\1c&HFFFFFF&} huwag mong
+Dialogue: 0,0:00:22.36,0:00:22.40,Main,,0,0,0,,“Nena, huwag mong
+Dialogue: 0,0:00:22.40,0:00:22.52,Main,,0,0,0,,“Nena, {\1c&H00E0FF&}huwag{\1c&HFFFFFF&} mong
+Dialogue: 0,0:00:22.52,0:00:22.60,Main,,0,0,0,,“Nena, huwag mong
+Dialogue: 0,0:00:22.60,0:00:22.68,Main,,0,0,0,,“Nena, huwag {\1c&H00E0FF&}mong{\1c&HFFFFFF&}
+Dialogue: 0,0:00:22.68,0:00:22.76,Main,,0,0,0,,“Nena, huwag mong
+Dialogue: 0,0:00:22.76,0:00:23.24,Main,,0,0,0,,{\1c&H00E0FF&}kalimutang{\1c&HFFFFFF&} kumain.
+Dialogue: 0,0:00:23.24,0:00:23.29,Main,,0,0,0,,kalimutang kumain.
+Dialogue: 0,0:00:23.29,0:00:24.04,Main,,0,0,0,,kalimutang {\1c&H00E0FF&}kumain.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.04,0:00:24.12,Main,,0,0,0,,kalimutang kumain.
+Dialogue: 0,0:00:24.12,0:00:24.20,Main,,0,0,0,,{\1c&H00E0FF&}At{\1c&HFFFFFF&} tigilan mo na
+Dialogue: 0,0:00:24.20,0:00:24.28,Main,,0,0,0,,At tigilan mo na
+Dialogue: 0,0:00:24.28,0:00:24.68,Main,,0,0,0,,At {\1c&H00E0FF&}tigilan{\1c&HFFFFFF&} mo na
+Dialogue: 0,0:00:24.68,0:00:24.72,Main,,0,0,0,,At tigilan mo na
+Dialogue: 0,0:00:24.72,0:00:24.76,Main,,0,0,0,,At tigilan {\1c&H00E0FF&}mo{\1c&HFFFFFF&} na
+Dialogue: 0,0:00:24.76,0:00:24.84,Main,,0,0,0,,At tigilan mo na
+Dialogue: 0,0:00:24.84,0:00:24.92,Main,,0,0,0,,At tigilan mo {\1c&H00E0FF&}na{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.92,0:00:24.96,Main,,0,0,0,,At tigilan mo na
+Dialogue: 0,0:00:24.96,0:00:25.00,Main,,0,0,0,,{\1c&H00E0FF&}ang{\1c&HFFFFFF&} pagkakape
+Dialogue: 0,0:00:25.00,0:00:25.08,Main,,0,0,0,,ang pagkakape
+Dialogue: 0,0:00:25.08,0:00:25.56,Main,,0,0,0,,ang {\1c&H00E0FF&}pagkakape{\1c&HFFFFFF&}
+Dialogue: 0,0:00:25.56,0:00:25.60,Main,,0,0,0,,ang pagkakape
+Dialogue: 0,0:00:25.60,0:00:25.72,Main,,0,0,0,,{\1c&H00E0FF&}nang{\1c&HFFFFFF&} walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:25.72,0:00:25.80,Main,,0,0,0,,nang walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:25.80,0:00:26.04,Main,,0,0,0,,nang {\1c&H00E0FF&}walang{\1c&HFFFFFF&}\Nlaman ang tiyan.”
+Dialogue: 0,0:00:26.04,0:00:26.12,Main,,0,0,0,,nang walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:26.12,0:00:26.28,Main,,0,0,0,,nang walang {\1c&H00E0FF&}\Nlaman{\1c&HFFFFFF&} ang tiyan.”
+Dialogue: 0,0:00:26.28,0:00:26.36,Main,,0,0,0,,nang walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:26.36,0:00:26.44,Main,,0,0,0,,nang walang\Nlaman {\1c&H00E0FF&}ang{\1c&HFFFFFF&} tiyan.”
+Dialogue: 0,0:00:26.44,0:00:26.48,Main,,0,0,0,,nang walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:26.48,0:00:27.32,Main,,0,0,0,,nang walang\Nlaman ang {\1c&H00E0FF&}tiyan.”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:27.32,0:00:27.40,Main,,0,0,0,,nang walang\Nlaman ang tiyan.”
+Dialogue: 0,0:00:27.40,0:00:27.96,Main,,0,0,0,,{\1c&H00E0FF&}Napatingin{\1c&HFFFFFF&} si\NLola sa kape.
+Dialogue: 0,0:00:27.96,0:00:28.04,Main,,0,0,0,,Napatingin si\NLola sa kape.
+Dialogue: 0,0:00:28.04,0:00:28.12,Main,,0,0,0,,Napatingin {\1c&H00E0FF&}si{\1c&HFFFFFF&}\NLola sa kape.
+Dialogue: 0,0:00:28.12,0:00:28.16,Main,,0,0,0,,Napatingin si\NLola sa kape.
+Dialogue: 0,0:00:28.16,0:00:28.36,Main,,0,0,0,,Napatingin si {\1c&H00E0FF&}\NLola{\1c&HFFFFFF&} sa kape.
+Dialogue: 0,0:00:28.36,0:00:28.44,Main,,0,0,0,,Napatingin si\NLola sa kape.
+Dialogue: 0,0:00:28.44,0:00:28.52,Main,,0,0,0,,Napatingin si\NLola {\1c&H00E0FF&}sa{\1c&HFFFFFF&} kape.
+Dialogue: 0,0:00:28.52,0:00:28.56,Main,,0,0,0,,Napatingin si\NLola sa kape.
+Dialogue: 0,0:00:28.56,0:00:28.92,Main,,0,0,0,,Napatingin si\NLola sa {\1c&H00E0FF&}kape.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:28.92,0:00:29.13,Main,,0,0,0,,Napatingin si\NLola sa kape.
+Dialogue: 0,0:00:29.32,0:00:29.96,Main,,0,0,0,,{\1c&H00E0FF&}“Bert?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:29.96,0:00:30.12,Main,,0,0,0,,“Bert?
+Dialogue: 0,0:00:30.12,0:00:30.44,Main,,0,0,0,,{\1c&H00E0FF&}Nandiyan{\1c&HFFFFFF&} ka ba?”
+Dialogue: 0,0:00:30.44,0:00:30.52,Main,,0,0,0,,Nandiyan ka ba?”
+Dialogue: 0,0:00:30.52,0:00:30.60,Main,,0,0,0,,Nandiyan {\1c&H00E0FF&}ka{\1c&HFFFFFF&} ba?”
+Dialogue: 0,0:00:30.60,0:00:30.72,Main,,0,0,0,,Nandiyan ka ba?”
+Dialogue: 0,0:00:30.72,0:00:31.12,Main,,0,0,0,,Nandiyan ka {\1c&H00E0FF&}ba?”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:31.12,0:00:31.33,Main,,0,0,0,,Nandiyan ka ba?”
+Dialogue: 0,0:00:31.40,0:00:31.72,Main,,0,0,0,,{\1c&H00E0FF&}Biglang{\1c&HFFFFFF&} may
+Dialogue: 0,0:00:31.72,0:00:31.80,Main,,0,0,0,,Biglang may
+Dialogue: 0,0:00:31.80,0:00:31.88,Main,,0,0,0,,Biglang {\1c&H00E0FF&}may{\1c&HFFFFFF&}
+Dialogue: 0,0:00:31.88,0:00:31.92,Main,,0,0,0,,Biglang may
+Dialogue: 0,0:00:31.92,0:00:32.36,Main,,0,0,0,,{\1c&H00E0FF&}kumalabog{\1c&HFFFFFF&} sa labas!
+Dialogue: 0,0:00:32.36,0:00:32.44,Main,,0,0,0,,kumalabog sa labas!
+Dialogue: 0,0:00:32.44,0:00:32.52,Main,,0,0,0,,kumalabog {\1c&H00E0FF&}sa{\1c&HFFFFFF&} labas!
+Dialogue: 0,0:00:32.52,0:00:32.60,Main,,0,0,0,,kumalabog sa labas!
+Dialogue: 0,0:00:32.60,0:00:33.12,Main,,0,0,0,,kumalabog sa {\1c&H00E0FF&}labas!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:33.12,0:00:33.24,Main,,0,0,0,,kumalabog sa labas!
+Dialogue: 0,0:00:33.24,0:00:33.72,Main,,0,0,0,,{\1c&H00E0FF&}Pagbukas{\1c&HFFFFFF&} niya ng pinto…
+Dialogue: 0,0:00:33.72,0:00:33.75,Main,,0,0,0,,Pagbukas niya ng pinto…
+Dialogue: 0,0:00:33.75,0:00:33.80,Main,,0,0,0,,Pagbukas {\1c&H00E0FF&}niya{\1c&HFFFFFF&} ng pinto…
+Dialogue: 0,0:00:33.80,0:00:33.88,Main,,0,0,0,,Pagbukas niya ng pinto…
+Dialogue: 0,0:00:33.88,0:00:33.96,Main,,0,0,0,,Pagbukas niya {\1c&H00E0FF&}ng{\1c&HFFFFFF&} pinto…
+Dialogue: 0,0:00:33.96,0:00:34.09,Main,,0,0,0,,Pagbukas niya ng pinto…
+Dialogue: 0,0:00:34.09,0:00:34.76,Main,,0,0,0,,Pagbukas niya ng {\1c&H00E0FF&}pinto…{\1c&HFFFFFF&}
+Dialogue: 0,0:00:34.76,0:00:34.84,Main,,0,0,0,,Pagbukas niya ng pinto…
+Dialogue: 0,0:00:34.84,0:00:35.08,Main,,0,0,0,,{\1c&H00E0FF&}walang{\1c&HFFFFFF&} tao.
+Dialogue: 0,0:00:35.08,0:00:35.16,Main,,0,0,0,,walang tao.
+Dialogue: 0,0:00:35.16,0:00:35.80,Main,,0,0,0,,walang {\1c&H00E0FF&}tao.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:35.80,0:00:36.01,Main,,0,0,0,,walang tao.
+Dialogue: 0,0:00:36.04,0:00:36.20,Main,,0,0,0,,{\1c&H00E0FF&}Nang{\1c&HFFFFFF&} sumunod na Lunes,
+Dialogue: 0,0:00:36.20,0:00:36.28,Main,,0,0,0,,Nang sumunod na Lunes,
+Dialogue: 0,0:00:36.28,0:00:36.60,Main,,0,0,0,,Nang {\1c&H00E0FF&}sumunod{\1c&HFFFFFF&} na Lunes,
+Dialogue: 0,0:00:36.60,0:00:36.68,Main,,0,0,0,,Nang sumunod na Lunes,
+Dialogue: 0,0:00:36.68,0:00:36.76,Main,,0,0,0,,Nang sumunod {\1c&H00E0FF&}na{\1c&HFFFFFF&} Lunes,
+Dialogue: 0,0:00:36.76,0:00:36.80,Main,,0,0,0,,Nang sumunod na Lunes,
+Dialogue: 0,0:00:36.80,0:00:37.40,Main,,0,0,0,,Nang sumunod na {\1c&H00E0FF&}Lunes,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:37.40,0:00:37.48,Main,,0,0,0,,Nang sumunod na Lunes,
+Dialogue: 0,0:00:37.48,0:00:38.04,Main,,0,0,0,,{\1c&H00E0FF&}nagtago{\1c&HFFFFFF&} si Lola
+Dialogue: 0,0:00:38.04,0:00:38.12,Main,,0,0,0,,nagtago si Lola
+Dialogue: 0,0:00:38.12,0:00:38.20,Main,,0,0,0,,nagtago {\1c&H00E0FF&}si{\1c&HFFFFFF&} Lola
+Dialogue: 0,0:00:38.20,0:00:38.24,Main,,0,0,0,,nagtago si Lola
+Dialogue: 0,0:00:38.24,0:00:38.44,Main,,0,0,0,,nagtago si {\1c&H00E0FF&}Lola{\1c&HFFFFFF&}
+Dialogue: 0,0:00:38.44,0:00:38.52,Main,,0,0,0,,nagtago si Lola
+Dialogue: 0,0:00:38.52,0:00:38.60,Main,,0,0,0,,{\1c&H00E0FF&}sa{\1c&HFFFFFF&} likod ng kurtina.
+Dialogue: 0,0:00:38.60,0:00:38.68,Main,,0,0,0,,sa likod ng kurtina.
+Dialogue: 0,0:00:38.68,0:00:38.84,Main,,0,0,0,,sa {\1c&H00E0FF&}likod{\1c&HFFFFFF&} ng kurtina.
+Dialogue: 0,0:00:38.84,0:00:38.92,Main,,0,0,0,,sa likod ng kurtina.
+Dialogue: 0,0:00:38.92,0:00:39.00,Main,,0,0,0,,sa likod {\1c&H00E0FF&}ng{\1c&HFFFFFF&} kurtina.
+Dialogue: 0,0:00:39.00,0:00:39.04,Main,,0,0,0,,sa likod ng kurtina.
+Dialogue: 0,0:00:39.04,0:00:39.88,Main,,0,0,0,,sa likod ng {\1c&H00E0FF&}kurtina.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:39.88,0:00:39.92,Main,,0,0,0,,sa likod ng kurtina.
+Dialogue: 0,0:00:39.92,0:00:40.12,Main,,0,0,0,,{\1c&H00E0FF&}Alas{\1c&HFFFFFF&} singko ng umaga.
+Dialogue: 0,0:00:40.12,0:00:40.20,Main,,0,0,0,,Alas singko ng umaga.
+Dialogue: 0,0:00:40.20,0:00:40.52,Main,,0,0,0,,Alas {\1c&H00E0FF&}singko{\1c&HFFFFFF&} ng umaga.
+Dialogue: 0,0:00:40.52,0:00:40.60,Main,,0,0,0,,Alas singko ng umaga.
+Dialogue: 0,0:00:40.60,0:00:40.68,Main,,0,0,0,,Alas singko {\1c&H00E0FF&}ng{\1c&HFFFFFF&} umaga.
+Dialogue: 0,0:00:40.68,0:00:40.76,Main,,0,0,0,,Alas singko ng umaga.
+Dialogue: 0,0:00:40.76,0:00:41.40,Main,,0,0,0,,Alas singko ng {\1c&H00E0FF&}umaga.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:41.40,0:00:41.48,Main,,0,0,0,,Alas singko ng umaga.
+Dialogue: 0,0:00:41.48,0:00:41.56,Main,,0,0,0,,{\1c&H00E0FF&}May{\1c&HFFFFFF&} maliit na kamay
+Dialogue: 0,0:00:41.56,0:00:41.64,Main,,0,0,0,,May maliit na kamay
+Dialogue: 0,0:00:41.64,0:00:41.96,Main,,0,0,0,,May {\1c&H00E0FF&}maliit{\1c&HFFFFFF&} na kamay
+Dialogue: 0,0:00:41.96,0:00:42.04,Main,,0,0,0,,May maliit na kamay
+Dialogue: 0,0:00:42.04,0:00:42.12,Main,,0,0,0,,May maliit {\1c&H00E0FF&}na{\1c&HFFFFFF&} kamay
+Dialogue: 0,0:00:42.12,0:00:42.17,Main,,0,0,0,,May maliit na kamay
+Dialogue: 0,0:00:42.17,0:00:42.44,Main,,0,0,0,,May maliit na {\1c&H00E0FF&}kamay{\1c&HFFFFFF&}
+Dialogue: 0,0:00:42.44,0:00:42.48,Main,,0,0,0,,May maliit na kamay
+Dialogue: 0,0:00:42.48,0:00:42.52,Main,,0,0,0,,{\1c&H00E0FF&}sa{\1c&HFFFFFF&} ilalim ng gate.
+Dialogue: 0,0:00:42.52,0:00:42.60,Main,,0,0,0,,sa ilalim ng gate.
+Dialogue: 0,0:00:42.60,0:00:42.92,Main,,0,0,0,,sa {\1c&H00E0FF&}ilalim{\1c&HFFFFFF&} ng gate.
+Dialogue: 0,0:00:42.92,0:00:43.00,Main,,0,0,0,,sa ilalim ng gate.
+Dialogue: 0,0:00:43.00,0:00:43.08,Main,,0,0,0,,sa ilalim {\1c&H00E0FF&}ng{\1c&HFFFFFF&} gate.
+Dialogue: 0,0:00:43.08,0:00:43.16,Main,,0,0,0,,sa ilalim ng gate.
+Dialogue: 0,0:00:43.16,0:00:43.64,Main,,0,0,0,,sa ilalim ng {\1c&H00E0FF&}gate.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:43.64,0:00:43.76,Main,,0,0,0,,sa ilalim ng gate.
+Dialogue: 0,0:00:43.76,0:00:43.96,Main,,0,0,0,,{\1c&H00E0FF&}Bigla{\1c&HFFFFFF&} niya\Nitong binuksan.
+Dialogue: 0,0:00:43.96,0:00:44.04,Main,,0,0,0,,Bigla niya\Nitong binuksan.
+Dialogue: 0,0:00:44.04,0:00:44.17,Main,,0,0,0,,Bigla {\1c&H00E0FF&}niya{\1c&HFFFFFF&}\Nitong binuksan.
+Dialogue: 0,0:00:44.17,0:00:44.23,Main,,0,0,0,,Bigla niya\Nitong binuksan.
+Dialogue: 0,0:00:44.23,0:00:44.36,Main,,0,0,0,,Bigla niya {\1c&H00E0FF&}\Nitong{\1c&HFFFFFF&} binuksan.
+Dialogue: 0,0:00:44.36,0:00:44.44,Main,,0,0,0,,Bigla niya\Nitong binuksan.
+Dialogue: 0,0:00:44.44,0:00:45.08,Main,,0,0,0,,Bigla niya\Nitong {\1c&H00E0FF&}binuksan.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.08,0:00:45.24,Main,,0,0,0,,Bigla niya\Nitong binuksan.
+Dialogue: 0,0:00:45.24,0:00:45.48,Main,,0,0,0,,{\1c&H00E0FF&}“Huli{\1c&HFFFFFF&} ka!”
+Dialogue: 0,0:00:45.48,0:00:45.56,Main,,0,0,0,,“Huli ka!”
+Dialogue: 0,0:00:45.56,0:00:45.80,Main,,0,0,0,,“Huli {\1c&H00E0FF&}ka!”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.80,0:00:46.01,Main,,0,0,0,,“Huli ka!”
+Dialogue: 0,0:00:46.04,0:00:46.36,Main,,0,0,0,,{\1c&H00E0FF&}“Ay!{\1c&HFFFFFF&} Lola!”
+Dialogue: 0,0:00:46.36,0:00:46.60,Main,,0,0,0,,“Ay! Lola!”
+Dialogue: 0,0:00:46.60,0:00:47.24,Main,,0,0,0,,“Ay! {\1c&H00E0FF&}Lola!”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:47.24,0:00:47.40,Main,,0,0,0,,“Ay! Lola!”
+Dialogue: 0,0:00:47.40,0:00:47.56,Main,,0,0,0,,{\1c&H00E0FF&}Ang{\1c&HFFFFFF&} apo niyang si Ben!
+Dialogue: 0,0:00:47.56,0:00:47.68,Main,,0,0,0,,Ang apo niyang si Ben!
+Dialogue: 0,0:00:47.68,0:00:47.80,Main,,0,0,0,,Ang {\1c&H00E0FF&}apo{\1c&HFFFFFF&} niyang si Ben!
+Dialogue: 0,0:00:47.80,0:00:47.84,Main,,0,0,0,,Ang apo niyang si Ben!
+Dialogue: 0,0:00:47.84,0:00:47.96,Main,,0,0,0,,Ang apo {\1c&H00E0FF&}niyang{\1c&HFFFFFF&} si Ben!
+Dialogue: 0,0:00:47.96,0:00:48.04,Main,,0,0,0,,Ang apo niyang si Ben!
+Dialogue: 0,0:00:48.04,0:00:48.20,Main,,0,0,0,,Ang apo niyang {\1c&H00E0FF&}si{\1c&HFFFFFF&} Ben!
+Dialogue: 0,0:00:48.20,0:00:48.40,Main,,0,0,0,,Ang apo niyang si Ben!
+Dialogue: 0,0:00:48.40,0:00:48.68,Main,,0,0,0,,Ang apo niyang si {\1c&H00E0FF&}Ben!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:48.68,0:00:48.89,Main,,0,0,0,,Ang apo niyang si Ben!
+Dialogue: 0,0:00:48.92,0:00:49.16,Main,,0,0,0,,{\1c&H00E0FF&}“Ikaw{\1c&HFFFFFF&} ang gumagawa
+Dialogue: 0,0:00:49.16,0:00:49.24,Main,,0,0,0,,“Ikaw ang gumagawa
+Dialogue: 0,0:00:49.24,0:00:49.32,Main,,0,0,0,,“Ikaw {\1c&H00E0FF&}ang{\1c&HFFFFFF&} gumagawa
+Dialogue: 0,0:00:49.32,0:00:49.37,Main,,0,0,0,,“Ikaw ang gumagawa
+Dialogue: 0,0:00:49.37,0:00:49.80,Main,,0,0,0,,“Ikaw ang {\1c&H00E0FF&}gumagawa{\1c&HFFFFFF&}
+Dialogue: 0,0:00:49.80,0:00:49.84,Main,,0,0,0,,“Ikaw ang gumagawa
+Dialogue: 0,0:00:49.84,0:00:49.88,Main,,0,0,0,,{\1c&H00E0FF&}ng{\1c&HFFFFFF&} mga sulat?”
+Dialogue: 0,0:00:49.88,0:00:49.92,Main,,0,0,0,,ng mga sulat?”
+Dialogue: 0,0:00:49.92,0:00:50.12,Main,,0,0,0,,ng {\1c&H00E0FF&}mga{\1c&HFFFFFF&} sulat?”
+Dialogue: 0,0:00:50.12,0:00:50.16,Main,,0,0,0,,ng mga sulat?”
+Dialogue: 0,0:00:50.16,0:00:50.76,Main,,0,0,0,,ng mga {\1c&H00E0FF&}sulat?”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:50.76,0:00:50.92,Main,,0,0,0,,ng mga sulat?”
+Dialogue: 0,0:00:50.92,0:00:51.32,Main,,0,0,0,,{\1c&H00E0FF&}Umiling{\1c&HFFFFFF&} si Ben.
+Dialogue: 0,0:00:51.32,0:00:51.40,Main,,0,0,0,,Umiling si Ben.
+Dialogue: 0,0:00:51.40,0:00:51.48,Main,,0,0,0,,Umiling {\1c&H00E0FF&}si{\1c&HFFFFFF&} Ben.
+Dialogue: 0,0:00:51.48,0:00:51.64,Main,,0,0,0,,Umiling si Ben.
+Dialogue: 0,0:00:51.64,0:00:51.96,Main,,0,0,0,,Umiling si {\1c&H00E0FF&}Ben.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:51.96,0:00:52.12,Main,,0,0,0,,Umiling si Ben.
+Dialogue: 0,0:00:52.12,0:00:52.52,Main,,0,0,0,,{\1c&H00E0FF&}“Hindi{\1c&HFFFFFF&} po, La…”
+Dialogue: 0,0:00:52.52,0:00:52.60,Main,,0,0,0,,“Hindi po, La…”
+Dialogue: 0,0:00:52.60,0:00:52.84,Main,,0,0,0,,“Hindi {\1c&H00E0FF&}po,{\1c&HFFFFFF&} La…”
+Dialogue: 0,0:00:52.84,0:00:52.96,Main,,0,0,0,,“Hindi po, La…”
+Dialogue: 0,0:00:52.96,0:00:53.48,Main,,0,0,0,,“Hindi po, {\1c&H00E0FF&}La…”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:53.48,0:00:53.52,Main,,0,0,0,,“Hindi po, La…”
+Dialogue: 0,0:00:53.52,0:00:53.80,Main,,0,0,0,,{\1c&H00E0FF&}Mula{\1c&HFFFFFF&} sa backpack niya,
+Dialogue: 0,0:00:53.80,0:00:53.88,Main,,0,0,0,,Mula sa backpack niya,
+Dialogue: 0,0:00:53.88,0:00:53.96,Main,,0,0,0,,Mula {\1c&H00E0FF&}sa{\1c&HFFFFFF&} backpack niya,
+Dialogue: 0,0:00:53.96,0:00:54.08,Main,,0,0,0,,Mula sa backpack niya,
+Dialogue: 0,0:00:54.08,0:00:54.36,Main,,0,0,0,,Mula sa {\1c&H00E0FF&}backpack{\1c&HFFFFFF&} niya,
+Dialogue: 0,0:00:54.36,0:00:54.44,Main,,0,0,0,,Mula sa backpack niya,
+Dialogue: 0,0:00:54.44,0:00:54.84,Main,,0,0,0,,Mula sa backpack {\1c&H00E0FF&}niya,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:54.84,0:00:54.92,Main,,0,0,0,,Mula sa backpack niya,
+Dialogue: 0,0:00:54.92,0:00:55.40,Main,,0,0,0,,{\1c&H00E0FF&}inilabas{\1c&HFFFFFF&} ni Ben ang
+Dialogue: 0,0:00:55.40,0:00:55.44,Main,,0,0,0,,inilabas ni Ben ang
+Dialogue: 0,0:00:55.44,0:00:55.48,Main,,0,0,0,,inilabas {\1c&H00E0FF&}ni{\1c&HFFFFFF&} Ben ang
+Dialogue: 0,0:00:55.48,0:00:55.56,Main,,0,0,0,,inilabas ni Ben ang
+Dialogue: 0,0:00:55.56,0:00:55.72,Main,,0,0,0,,inilabas ni {\1c&H00E0FF&}Ben{\1c&HFFFFFF&} ang
+Dialogue: 0,0:00:55.72,0:00:55.80,Main,,0,0,0,,inilabas ni Ben ang
+Dialogue: 0,0:00:55.80,0:00:55.88,Main,,0,0,0,,inilabas ni Ben {\1c&H00E0FF&}ang{\1c&HFFFFFF&}
+Dialogue: 0,0:00:55.88,0:00:55.96,Main,,0,0,0,,inilabas ni Ben ang
+Dialogue: 0,0:00:55.96,0:00:56.20,Main,,0,0,0,,{\1c&H00E0FF&}isang{\1c&HFFFFFF&} kahong\Npuno ng sobre.
+Dialogue: 0,0:00:56.20,0:00:56.28,Main,,0,0,0,,isang kahong\Npuno ng sobre.
+Dialogue: 0,0:00:56.28,0:00:56.52,Main,,0,0,0,,isang {\1c&H00E0FF&}kahong{\1c&HFFFFFF&}\Npuno ng sobre.
+Dialogue: 0,0:00:56.52,0:00:56.60,Main,,0,0,0,,isang kahong\Npuno ng sobre.
+Dialogue: 0,0:00:56.60,0:00:56.92,Main,,0,0,0,,isang kahong {\1c&H00E0FF&}\Npuno{\1c&HFFFFFF&} ng sobre.
+Dialogue: 0,0:00:56.92,0:00:57.00,Main,,0,0,0,,isang kahong\Npuno ng sobre.
+Dialogue: 0,0:00:57.00,0:00:57.08,Main,,0,0,0,,isang kahong\Npuno {\1c&H00E0FF&}ng{\1c&HFFFFFF&} sobre.
+Dialogue: 0,0:00:57.08,0:00:57.16,Main,,0,0,0,,isang kahong\Npuno ng sobre.
+Dialogue: 0,0:00:57.16,0:00:57.88,Main,,0,0,0,,isang kahong\Npuno ng {\1c&H00E0FF&}sobre.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:57.88,0:00:57.92,Main,,0,0,0,,isang kahong\Npuno ng sobre.
+Dialogue: 0,0:00:57.92,0:00:58.04,Main,,0,0,0,,{\1c&H00E0FF&}“Si{\1c&HFFFFFF&} Lolo po talaga
+Dialogue: 0,0:00:58.04,0:00:58.08,Main,,0,0,0,,“Si Lolo po talaga
+Dialogue: 0,0:00:58.08,0:00:58.36,Main,,0,0,0,,“Si {\1c&H00E0FF&}Lolo{\1c&HFFFFFF&} po talaga
+Dialogue: 0,0:00:58.36,0:00:58.44,Main,,0,0,0,,“Si Lolo po talaga
+Dialogue: 0,0:00:58.44,0:00:58.52,Main,,0,0,0,,“Si Lolo {\1c&H00E0FF&}po{\1c&HFFFFFF&} talaga
+Dialogue: 0,0:00:58.52,0:00:58.60,Main,,0,0,0,,“Si Lolo po talaga
+Dialogue: 0,0:00:58.60,0:00:58.84,Main,,0,0,0,,“Si Lolo po {\1c&H00E0FF&}talaga{\1c&HFFFFFF&}
+Dialogue: 0,0:00:58.84,0:00:58.88,Main,,0,0,0,,“Si Lolo po talaga
+Dialogue: 0,0:00:58.88,0:00:58.92,Main,,0,0,0,,{\1c&H00E0FF&}ang{\1c&HFFFFFF&} sumulat ng
+Dialogue: 0,0:00:58.92,0:00:59.00,Main,,0,0,0,,ang sumulat ng
+Dialogue: 0,0:00:59.00,0:00:59.40,Main,,0,0,0,,ang {\1c&H00E0FF&}sumulat{\1c&HFFFFFF&} ng
+Dialogue: 0,0:00:59.40,0:00:59.48,Main,,0,0,0,,ang sumulat ng
+Dialogue: 0,0:00:59.48,0:00:59.56,Main,,0,0,0,,ang sumulat {\1c&H00E0FF&}ng{\1c&HFFFFFF&}
+Dialogue: 0,0:00:59.56,0:00:59.60,Main,,0,0,0,,ang sumulat ng
+Dialogue: 0,0:00:59.60,0:00:59.80,Main,,0,0,0,,{\1c&H00E0FF&}lahat{\1c&HFFFFFF&} ng ’yan
+Dialogue: 0,0:00:59.80,0:00:59.88,Main,,0,0,0,,lahat ng ’yan
+Dialogue: 0,0:00:59.88,0:00:59.96,Main,,0,0,0,,lahat {\1c&H00E0FF&}ng{\1c&HFFFFFF&} ’yan
+Dialogue: 0,0:00:59.96,0:01:00.01,Main,,0,0,0,,lahat ng ’yan
+Dialogue: 0,0:01:00.01,0:01:00.12,Main,,0,0,0,,lahat ng {\1c&H00E0FF&}’yan{\1c&HFFFFFF&}
+Dialogue: 0,0:01:00.12,0:01:00.20,Main,,0,0,0,,lahat ng ’yan
+Dialogue: 0,0:01:00.20,0:01:00.44,Main,,0,0,0,,{\1c&H00E0FF&}bago{\1c&HFFFFFF&} siya namatay.”
+Dialogue: 0,0:01:00.44,0:01:00.48,Main,,0,0,0,,bago siya namatay.”
+Dialogue: 0,0:01:00.48,0:01:00.56,Main,,0,0,0,,bago {\1c&H00E0FF&}siya{\1c&HFFFFFF&} namatay.”
+Dialogue: 0,0:01:00.56,0:01:00.60,Main,,0,0,0,,bago siya namatay.”
+Dialogue: 0,0:01:00.60,0:01:01.24,Main,,0,0,0,,bago siya {\1c&H00E0FF&}namatay.”{\1c&HFFFFFF&}
+Dialogue: 0,0:01:01.24,0:01:01.40,Main,,0,0,0,,bago siya namatay.”
+Dialogue: 0,0:01:01.40,0:01:01.72,Main,,0,0,0,,{\1c&H00E0FF&}“Pero{\1c&HFFFFFF&} La…
+Dialogue: 0,0:01:01.72,0:01:01.84,Main,,0,0,0,,“Pero La…
+Dialogue: 0,0:01:01.84,0:01:02.36,Main,,0,0,0,,“Pero {\1c&H00E0FF&}La…{\1c&HFFFFFF&}
+Dialogue: 0,0:01:02.36,0:01:02.44,Main,,0,0,0,,“Pero La…
+Dialogue: 0,0:01:02.44,0:01:02.52,Main,,0,0,0,,{\1c&H00E0FF&}ito{\1c&HFFFFFF&} na po ang huli.”
+Dialogue: 0,0:01:02.52,0:01:02.60,Main,,0,0,0,,ito na po ang huli.”
+Dialogue: 0,0:01:02.60,0:01:02.68,Main,,0,0,0,,ito {\1c&H00E0FF&}na{\1c&HFFFFFF&} po ang huli.”
+Dialogue: 0,0:01:02.68,0:01:02.76,Main,,0,0,0,,ito na po ang huli.”
+Dialogue: 0,0:01:02.76,0:01:02.84,Main,,0,0,0,,ito na {\1c&H00E0FF&}po{\1c&HFFFFFF&} ang huli.”
+Dialogue: 0,0:01:02.84,0:01:02.88,Main,,0,0,0,,ito na po ang huli.”
+Dialogue: 0,0:01:02.88,0:01:02.92,Main,,0,0,0,,ito na po {\1c&H00E0FF&}ang{\1c&HFFFFFF&} huli.”
+Dialogue: 0,0:01:02.92,0:01:03.00,Main,,0,0,0,,ito na po ang huli.”
+Dialogue: 0,0:01:03.00,0:01:03.72,Main,,0,0,0,,ito na po ang {\1c&H00E0FF&}huli.”{\1c&HFFFFFF&}
+Dialogue: 0,0:01:03.72,0:01:03.76,Main,,0,0,0,,ito na po ang huli.”
+Dialogue: 0,0:01:03.76,0:01:04.44,Main,,0,0,0,,{\1c&H00E0FF&}Dahan-dahang{\1c&HFFFFFF&} binuksan
+Dialogue: 0,0:01:04.44,0:01:04.52,Main,,0,0,0,,Dahan-dahang binuksan
+Dialogue: 0,0:01:04.52,0:01:04.92,Main,,0,0,0,,Dahan-dahang {\1c&H00E0FF&}binuksan{\1c&HFFFFFF&}
+Dialogue: 0,0:01:04.92,0:01:04.96,Main,,0,0,0,,Dahan-dahang binuksan
+Dialogue: 0,0:01:04.96,0:01:05.00,Main,,0,0,0,,{\1c&H00E0FF&}ni{\1c&HFFFFFF&} Lola ang sulat.
+Dialogue: 0,0:01:05.00,0:01:05.08,Main,,0,0,0,,ni Lola ang sulat.
+Dialogue: 0,0:01:05.08,0:01:05.32,Main,,0,0,0,,ni {\1c&H00E0FF&}Lola{\1c&HFFFFFF&} ang sulat.
+Dialogue: 0,0:01:05.32,0:01:05.40,Main,,0,0,0,,ni Lola ang sulat.
+Dialogue: 0,0:01:05.40,0:01:05.48,Main,,0,0,0,,ni Lola {\1c&H00E0FF&}ang{\1c&HFFFFFF&} sulat.
+Dialogue: 0,0:01:05.48,0:01:05.56,Main,,0,0,0,,ni Lola ang sulat.
+Dialogue: 0,0:01:05.56,0:01:06.04,Main,,0,0,0,,ni Lola ang {\1c&H00E0FF&}sulat.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:06.04,0:01:06.25,Main,,0,0,0,,ni Lola ang sulat.
+Dialogue: 0,0:01:06.52,0:01:07.24,Main,,0,0,0,,{\1c&H00E0FF&}“Nena,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:07.24,0:01:07.28,Main,,0,0,0,,“Nena,
+Dialogue: 0,0:01:07.28,0:01:07.40,Main,,0,0,0,,{\1c&H00E0FF&}kung{\1c&HFFFFFF&} nababasa mo na ito,
+Dialogue: 0,0:01:07.40,0:01:07.44,Main,,0,0,0,,kung nababasa mo na ito,
+Dialogue: 0,0:01:07.44,0:01:07.96,Main,,0,0,0,,kung {\1c&H00E0FF&}nababasa{\1c&HFFFFFF&} mo na ito,
+Dialogue: 0,0:01:07.96,0:01:08.00,Main,,0,0,0,,kung nababasa mo na ito,
+Dialogue: 0,0:01:08.00,0:01:08.04,Main,,0,0,0,,kung nababasa {\1c&H00E0FF&}mo{\1c&HFFFFFF&} na ito,
+Dialogue: 0,0:01:08.04,0:01:08.12,Main,,0,0,0,,kung nababasa mo na ito,
+Dialogue: 0,0:01:08.12,0:01:08.20,Main,,0,0,0,,kung nababasa mo {\1c&H00E0FF&}na{\1c&HFFFFFF&} ito,
+Dialogue: 0,0:01:08.20,0:01:08.36,Main,,0,0,0,,kung nababasa mo na ito,
+Dialogue: 0,0:01:08.36,0:01:08.84,Main,,0,0,0,,kung nababasa mo na {\1c&H00E0FF&}ito,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:08.84,0:01:08.96,Main,,0,0,0,,kung nababasa mo na ito,
+Dialogue: 0,0:01:08.96,0:01:09.40,Main,,0,0,0,,{\1c&H00E0FF&}siguro{\1c&HFFFFFF&} malaki na si Ben.
+Dialogue: 0,0:01:09.40,0:01:09.64,Main,,0,0,0,,siguro malaki na si Ben.
+Dialogue: 0,0:01:09.64,0:01:09.96,Main,,0,0,0,,siguro {\1c&H00E0FF&}malaki{\1c&HFFFFFF&} na si Ben.
+Dialogue: 0,0:01:09.96,0:01:10.00,Main,,0,0,0,,siguro malaki na si Ben.
+Dialogue: 0,0:01:10.00,0:01:10.04,Main,,0,0,0,,siguro malaki {\1c&H00E0FF&}na{\1c&HFFFFFF&} si Ben.
+Dialogue: 0,0:01:10.04,0:01:10.12,Main,,0,0,0,,siguro malaki na si Ben.
+Dialogue: 0,0:01:10.12,0:01:10.20,Main,,0,0,0,,siguro malaki na {\1c&H00E0FF&}si{\1c&HFFFFFF&} Ben.
+Dialogue: 0,0:01:10.20,0:01:10.36,Main,,0,0,0,,siguro malaki na si Ben.
+Dialogue: 0,0:01:10.36,0:01:10.84,Main,,0,0,0,,siguro malaki na si {\1c&H00E0FF&}Ben.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:10.84,0:01:10.88,Main,,0,0,0,,siguro malaki na si Ben.
+Dialogue: 0,0:01:10.88,0:01:11.16,Main,,0,0,0,,{\1c&H00E0FF&}Hindi{\1c&HFFFFFF&} na kita susulatan
+Dialogue: 0,0:01:11.16,0:01:11.20,Main,,0,0,0,,Hindi na kita susulatan
+Dialogue: 0,0:01:11.20,0:01:11.24,Main,,0,0,0,,Hindi {\1c&H00E0FF&}na{\1c&HFFFFFF&} kita susulatan
+Dialogue: 0,0:01:11.24,0:01:11.28,Main,,0,0,0,,Hindi na kita susulatan
+Dialogue: 0,0:01:11.28,0:01:11.48,Main,,0,0,0,,Hindi na {\1c&H00E0FF&}kita{\1c&HFFFFFF&} susulatan
+Dialogue: 0,0:01:11.48,0:01:11.60,Main,,0,0,0,,Hindi na kita susulatan
+Dialogue: 0,0:01:11.60,0:01:12.12,Main,,0,0,0,,Hindi na kita {\1c&H00E0FF&}susulatan{\1c&HFFFFFF&}
+Dialogue: 0,0:01:12.12,0:01:12.20,Main,,0,0,0,,Hindi na kita susulatan
+Dialogue: 0,0:01:12.20,0:01:12.76,Main,,0,0,0,,{\1c&H00E0FF&}pagkatapos{\1c&HFFFFFF&} nito.
+Dialogue: 0,0:01:12.76,0:01:12.87,Main,,0,0,0,,pagkatapos nito.
+Dialogue: 0,0:01:12.87,0:01:13.40,Main,,0,0,0,,pagkatapos {\1c&H00E0FF&}nito.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:13.40,0:01:13.53,Main,,0,0,0,,pagkatapos nito.
+Dialogue: 0,0:01:13.53,0:01:13.80,Main,,0,0,0,,{\1c&H00E0FF&}Kasi{\1c&HFFFFFF&} ang batang
+Dialogue: 0,0:01:13.80,0:01:14.04,Main,,0,0,0,,Kasi ang batang
+Dialogue: 0,0:01:14.04,0:01:14.28,Main,,0,0,0,,Kasi {\1c&H00E0FF&}ang{\1c&HFFFFFF&} batang
+Dialogue: 0,0:01:14.28,0:01:14.40,Main,,0,0,0,,Kasi ang batang
+Dialogue: 0,0:01:14.40,0:01:14.60,Main,,0,0,0,,Kasi ang {\1c&H00E0FF&}batang{\1c&HFFFFFF&}
+Dialogue: 0,0:01:14.60,0:01:14.64,Main,,0,0,0,,Kasi ang batang
+Dialogue: 0,0:01:14.64,0:01:15.16,Main,,0,0,0,,{\1c&H00E0FF&}nagdadala{\1c&HFFFFFF&} ng\Nmga sulat ko…
+Dialogue: 0,0:01:15.16,0:01:15.24,Main,,0,0,0,,nagdadala ng\Nmga sulat ko…
+Dialogue: 0,0:01:15.24,0:01:15.32,Main,,0,0,0,,nagdadala {\1c&H00E0FF&}ng{\1c&HFFFFFF&}\Nmga sulat ko…
+Dialogue: 0,0:01:15.32,0:01:15.37,Main,,0,0,0,,nagdadala ng\Nmga sulat ko…
+Dialogue: 0,0:01:15.37,0:01:15.48,Main,,0,0,0,,nagdadala ng {\1c&H00E0FF&}\Nmga{\1c&HFFFFFF&} sulat ko…
+Dialogue: 0,0:01:15.48,0:01:15.56,Main,,0,0,0,,nagdadala ng\Nmga sulat ko…
+Dialogue: 0,0:01:15.56,0:01:15.88,Main,,0,0,0,,nagdadala ng\Nmga {\1c&H00E0FF&}sulat{\1c&HFFFFFF&} ko…
+Dialogue: 0,0:01:15.88,0:01:16.00,Main,,0,0,0,,nagdadala ng\Nmga sulat ko…
+Dialogue: 0,0:01:16.00,0:01:16.44,Main,,0,0,0,,nagdadala ng\Nmga sulat {\1c&H00E0FF&}ko…{\1c&HFFFFFF&}
+Dialogue: 0,0:01:16.44,0:01:16.52,Main,,0,0,0,,nagdadala ng\Nmga sulat ko…
+Dialogue: 0,0:01:16.52,0:01:16.64,Main,,0,0,0,,{\1c&H00E0FF&}siya{\1c&HFFFFFF&} na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:16.64,0:01:16.68,Main,,0,0,0,,siya na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:16.68,0:01:16.84,Main,,0,0,0,,siya {\1c&H00E0FF&}na{\1c&HFFFFFF&} ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:16.84,0:01:16.92,Main,,0,0,0,,siya na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:16.92,0:01:17.00,Main,,0,0,0,,siya na {\1c&H00E0FF&}ang{\1c&HFFFFFF&}\Nbahala sa’yo.”
+Dialogue: 0,0:01:17.00,0:01:17.08,Main,,0,0,0,,siya na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:17.08,0:01:17.40,Main,,0,0,0,,siya na ang {\1c&H00E0FF&}\Nbahala{\1c&HFFFFFF&} sa’yo.”
+Dialogue: 0,0:01:17.40,0:01:17.48,Main,,0,0,0,,siya na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:17.48,0:01:18.20,Main,,0,0,0,,siya na ang\Nbahala {\1c&H00E0FF&}sa’yo.”{\1c&HFFFFFF&}
+Dialogue: 0,0:01:18.20,0:01:18.24,Main,,0,0,0,,siya na ang\Nbahala sa’yo.”
+Dialogue: 0,0:01:18.24,0:01:18.92,Main,,0,0,0,,{\1c&H00E0FF&}Napaluha{\1c&HFFFFFF&} si Lola.
+Dialogue: 0,0:01:18.92,0:01:19.00,Main,,0,0,0,,Napaluha si Lola.
+Dialogue: 0,0:01:19.00,0:01:19.08,Main,,0,0,0,,Napaluha {\1c&H00E0FF&}si{\1c&HFFFFFF&} Lola.
+Dialogue: 0,0:01:19.08,0:01:19.12,Main,,0,0,0,,Napaluha si Lola.
+Dialogue: 0,0:01:19.12,0:01:19.72,Main,,0,0,0,,Napaluha si {\1c&H00E0FF&}Lola.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:19.72,0:01:19.93,Main,,0,0,0,,Napaluha si Lola.
+Dialogue: 0,0:01:19.96,0:01:21.00,Main,,0,0,0,,{\1c&H00E0FF&}Kinabukasan,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:21.00,0:01:21.08,Main,,0,0,0,,Kinabukasan,
+Dialogue: 0,0:01:21.08,0:01:21.16,Main,,0,0,0,,{\1c&H00E0FF&}may{\1c&HFFFFFF&} bagong sobre
+Dialogue: 0,0:01:21.16,0:01:21.24,Main,,0,0,0,,may bagong sobre
+Dialogue: 0,0:01:21.24,0:01:21.64,Main,,0,0,0,,may {\1c&H00E0FF&}bagong{\1c&HFFFFFF&} sobre
+Dialogue: 0,0:01:21.64,0:01:21.68,Main,,0,0,0,,may bagong sobre
+Dialogue: 0,0:01:21.68,0:01:22.04,Main,,0,0,0,,may bagong {\1c&H00E0FF&}sobre{\1c&HFFFFFF&}
+Dialogue: 0,0:01:22.04,0:01:22.12,Main,,0,0,0,,may bagong sobre
+Dialogue: 0,0:01:22.12,0:01:22.20,Main,,0,0,0,,{\1c&H00E0FF&}sa{\1c&HFFFFFF&} ilalim ng pinto.
+Dialogue: 0,0:01:22.20,0:01:22.28,Main,,0,0,0,,sa ilalim ng pinto.
+Dialogue: 0,0:01:22.28,0:01:22.52,Main,,0,0,0,,sa {\1c&H00E0FF&}ilalim{\1c&HFFFFFF&} ng pinto.
+Dialogue: 0,0:01:22.52,0:01:22.60,Main,,0,0,0,,sa ilalim ng pinto.
+Dialogue: 0,0:01:22.60,0:01:22.76,Main,,0,0,0,,sa ilalim {\1c&H00E0FF&}ng{\1c&HFFFFFF&} pinto.
+Dialogue: 0,0:01:22.76,0:01:22.89,Main,,0,0,0,,sa ilalim ng pinto.
+Dialogue: 0,0:01:22.89,0:01:23.48,Main,,0,0,0,,sa ilalim ng {\1c&H00E0FF&}pinto.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:23.48,0:01:23.56,Main,,0,0,0,,sa ilalim ng pinto.
+Dialogue: 0,0:01:23.56,0:01:23.96,Main,,0,0,0,,{\1c&H00E0FF&}“La,{\1c&HFFFFFF&} kumain ka na ba?
+Dialogue: 0,0:01:23.96,0:01:24.00,Main,,0,0,0,,“La, kumain ka na ba?
+Dialogue: 0,0:01:24.00,0:01:24.36,Main,,0,0,0,,“La, {\1c&H00E0FF&}kumain{\1c&HFFFFFF&} ka na ba?
+Dialogue: 0,0:01:24.36,0:01:24.40,Main,,0,0,0,,“La, kumain ka na ba?
+Dialogue: 0,0:01:24.40,0:01:24.44,Main,,0,0,0,,“La, kumain {\1c&H00E0FF&}ka{\1c&HFFFFFF&} na ba?
+Dialogue: 0,0:01:24.44,0:01:24.48,Main,,0,0,0,,“La, kumain ka na ba?
+Dialogue: 0,0:01:24.48,0:01:24.52,Main,,0,0,0,,“La, kumain ka {\1c&H00E0FF&}na{\1c&HFFFFFF&} ba?
+Dialogue: 0,0:01:24.52,0:01:24.60,Main,,0,0,0,,“La, kumain ka na ba?
+Dialogue: 0,0:01:24.60,0:01:25.00,Main,,0,0,0,,“La, kumain ka na {\1c&H00E0FF&}ba?{\1c&HFFFFFF&}
+Dialogue: 0,0:01:25.00,0:01:25.04,Main,,0,0,0,,“La, kumain ka na ba?
+Dialogue: 0,0:01:25.04,0:01:25.40,Main,,0,0,0,,{\1c&H00E0FF&}Papunta{\1c&HFFFFFF&} na ako.
+Dialogue: 0,0:01:25.40,0:01:25.44,Main,,0,0,0,,Papunta na ako.
+Dialogue: 0,0:01:25.44,0:01:25.48,Main,,0,0,0,,Papunta {\1c&H00E0FF&}na{\1c&HFFFFFF&} ako.
+Dialogue: 0,0:01:25.48,0:01:25.64,Main,,0,0,0,,Papunta na ako.
+Dialogue: 0,0:01:25.64,0:01:25.92,Main,,0,0,0,,Papunta na {\1c&H00E0FF&}ako.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:25.92,0:01:26.04,Main,,0,0,0,,Papunta na ako.
+Dialogue: 0,0:01:26.04,0:01:26.20,Main,,0,0,0,,{\1c&H00E0FF&}May{\1c&HFFFFFF&} dala akong pandesal.
+Dialogue: 0,0:01:26.20,0:01:26.28,Main,,0,0,0,,May dala akong pandesal.
+Dialogue: 0,0:01:26.28,0:01:26.44,Main,,0,0,0,,May {\1c&H00E0FF&}dala{\1c&HFFFFFF&} akong pandesal.
+Dialogue: 0,0:01:26.44,0:01:26.48,Main,,0,0,0,,May dala akong pandesal.
+Dialogue: 0,0:01:26.48,0:01:26.60,Main,,0,0,0,,May dala {\1c&H00E0FF&}akong{\1c&HFFFFFF&} pandesal.
+Dialogue: 0,0:01:26.60,0:01:26.64,Main,,0,0,0,,May dala akong pandesal.
+Dialogue: 0,0:01:26.64,0:01:27.48,Main,,0,0,0,,May dala akong {\1c&H00E0FF&}pandesal.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:27.48,0:01:27.52,Main,,0,0,0,,May dala akong pandesal.
+Dialogue: 0,0:01:27.52,0:01:28.68,Main,,0,0,0,,{\1c&H00E0FF&}Nagmamahal,{\1c&HFFFFFF&} Ben.”
+Dialogue: 0,0:01:28.68,0:01:28.76,Main,,0,0,0,,Nagmamahal, Ben.”
+Dialogue: 0,0:01:28.76,0:01:29.32,Main,,0,0,0,,Nagmamahal, {\1c&H00E0FF&}Ben.”{\1c&HFFFFFF&}
+Dialogue: 0,0:01:29.32,0:01:29.53,Main,,0,0,0,,Nagmamahal, Ben.”
