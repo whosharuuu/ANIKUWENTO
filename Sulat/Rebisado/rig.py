@@ -1,11 +1,15 @@
-﻿from PIL import Image,ImageDraw,ImageFont,ImageOps,ImageFilter
-import numpy as np,math,random
+﻿import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from anikuwento_assets import font_path
+
+from PIL import Image,ImageDraw,ImageFont,ImageOps,ImageFilter
+import numpy as np,math,random
 from functools import lru_cache
 O=Path('../outputs')
 K='#21182c';H='#151223';C='#fff1d1';G='#285b57';Y='#f6bd5c';R='#b64d39';B='#293a51'
 @lru_cache(None)
-def font(n):return ImageFont.truetype('C:/Windows/Fonts/seguibl.ttf',n)
+def font(n):return ImageFont.truetype(font_path('seguibl.ttf'),n)
 from math import sin,cos,pi,sqrt
 S=1.5
 def pt(x,y):return(round(x*S),round(y*S))

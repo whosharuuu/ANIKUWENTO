@@ -1,7 +1,12 @@
-﻿from PIL import Image, ImageDraw, ImageFont,ImageOps
+﻿import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anikuwento_assets import font_path, caption_filter
+
+from PIL import Image, ImageDraw, ImageFont,ImageOps
 from math import *
 from functools import lru_cache
-import random,numpy as np,sys,subprocess as sp,imageio_ffmpeg as ff,json
+import random,numpy as np,subprocess as sp,imageio_ffmpeg as ff,json
 K='#383343';F='#E8B28C';C='#F4E7D2';G='#527B74';Y='#DBAF62';M='#815356';H='#B4AFBA'
 amp=np.load('amp.npy')
 def clamp(x):return max(0,min(x,1))
@@ -20,7 +25,7 @@ def poly(a,c,o=None,b=4):
  d.polygon([p(*z) for z in a],c)
  if o:l(a+[a[0]],o,b)
 @lru_cache(None)
-def font(n):return ImageFont.truetype('C:/Windows/Fonts/georgiai.ttf',n)
+def font(n):return ImageFont.truetype(font_path('georgiai.ttf'),n)
 def tx(x,y,a,n,c=K):d.text(p(x,y),a,font=font(round(n*S*2)),fill=c,anchor='mm')
 def env(x,y,w):
  h=w*.6
@@ -347,7 +352,7 @@ def shot(i):
  u=max(0,min(1080-w,2*cx-w/2));v=max(0,min(1920-h,2*cy-h/2))
  return im.resize((1080,1920),Image.Resampling.BILINEAR,box=(u,v,u+w,v+h))
 if __name__=='__main__':
- pipe=sp.Popen([ff.get_ffmpeg_exe(),'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-vf','ass=Sulat.ass','-c:v','libx264','-preset','veryfast','-crf','17','-threads','5','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','picture-r2.mp4'],stdin=sp.PIPE)
+ pipe=sp.Popen([ff.get_ffmpeg_exe(),'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-vf',caption_filter('Sulat.ass'),'-c:v','libx264','-preset','veryfast','-crf','17','-threads','5','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','picture-r2.mp4'],stdin=sp.PIPE)
  for i in range(2700):
   pipe.stdin.write(shot(i).tobytes())
   if i%300==0:print(i,flush=True)

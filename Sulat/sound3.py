@@ -1,5 +1,9 @@
-﻿import wave,subprocess as sp,imageio_ffmpeg as ff,numpy as np,json
+﻿import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anikuwento_assets import music_path
+
+import wave,subprocess as sp,imageio_ffmpeg as ff,numpy as np,json
 R=24000
 def read(f):return np.frombuffer(wave.open(f).readframes(R*100),'<i2')/32768.
 def save(f,x):
@@ -29,7 +33,7 @@ for t in [39.5,40.0,41.8,42.3,85.5,86,86.5,87,87.5,88]:
 for t in [81.2,81.43,83.45,85.8,88.5,89.85]:sound(t,1800,.25,.008,'b',3700)
 music[-R:]*=np.linspace(1,0,R)
 
-song=Path.home()/'Downloads'/'Panaginip - nicole (Lyrics).mp3'
+song=music_path()
 ffx=ff.get_ffmpeg_exe()
 z=sp.check_output([ffx,'-v','error','-i',str(song),'-t','90','-ac','2','-ar','48000','-f','f32le','-'])
 a=np.frombuffer(z,'<f4').reshape(-1,2)

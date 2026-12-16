@@ -1,7 +1,12 @@
-﻿from PIL import Image, ImageDraw, ImageFont,ImageOps
+﻿import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anikuwento_assets import font_path
+
+from PIL import Image, ImageDraw, ImageFont,ImageOps
 from math import *
 from functools import lru_cache
-import random,numpy as np,sys,subprocess as sp,imageio_ffmpeg as ff,json
+import random,numpy as np,subprocess as sp,imageio_ffmpeg as ff,json
 K='#383343';F='#E8B28C';C='#F4E7D2';G='#527B74';Y='#DBAF62';M='#815356';H='#B4AFBA'
 amp=np.load('amp.npy')
 def clamp(x):return max(0,min(x,1))
@@ -20,7 +25,7 @@ def poly(a,c,o=None,b=4):
  d.polygon([p(*z) for z in a],c)
  if o:l(a+[a[0]],o,b)
 @lru_cache(None)
-def font(n):return ImageFont.truetype('C:/Windows/Fonts/georgiai.ttf',n)
+def font(n):return ImageFont.truetype(font_path('georgiai.ttf'),n)
 def tx(x,y,a,n,c=K):d.text(p(x,y),a,font=font(round(n*S*2)),fill=c,anchor='mm')
 def env(x,y,w):
  h=w*.6
@@ -337,7 +342,6 @@ def shot(i):
  w=1080/zoom;h=1920/zoom
  u=max(0,min(1080-w,2*cx-w/2));v=max(0,min(1920-h,2*cy-h/2))
  return im.resize((540,960),Image.Resampling.LANCZOS,box=(u,v,u+w,v+h))
-from pathlib import Path
 pairs=[
 (0.05,2.82,'00:00–00:03','Ang unang sulat','Mula sa nanginginig na sobre, angat sa mga mata ni Lola.'),
 (3.92,6.42,'00:03–00:10','Tuwing Lunes','Dumaan sa bakuran. Ibaba ang tingin sa sobre sa gate.'),
@@ -352,7 +356,7 @@ pairs=[
 (64.24,79.56,'01:03.7–01:20','Ang huling bilin','Mula sa huling sobre, dahan-dahang lumapit sa pagpatak ng luha.'),
 (85.04,89.63,'01:20–01:30','Pandesal','Sabayan ang mga hakbang ni Ben. Padaanin ang halaman sa harap. Tapusin sa pirma.')]
 def typeface(n,b=True):
- return ImageFont.truetype('C:/Windows/Fonts/'+('segoeuib' if b else 'segoeui')+'.ttf',n)
+ return ImageFont.truetype(font_path('segoeuib.ttf' if b else 'segoeui.ttf'),n)
 def board(k):
  page=Image.new('RGB',(1440,1910),'#F5F2E9');pen=ImageDraw.Draw(page)
  def label(x,y,s,n,col='#313D45',bold=True):

@@ -1,5 +1,9 @@
-﻿import sys,os
+﻿import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from anikuwento_assets import font_path
+
+import os
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from village import *
 import village as V,rig as R,subprocess as sp,imageio_ffmpeg as ff,json
@@ -23,7 +27,7 @@ def sheet(x,y,s=1):
 def handtext(x,y,st,n,c=ink):
  R.d.text(pt(x,y),st,font=script(round(n*1.5)),fill=c,anchor='mm')
 @lru_cache(None)
-def script(n):return ImageFont.truetype('C:/Windows/Fonts/LHANDW.TTF',n)
+def script(n):return ImageFont.truetype(font_path('LHANDW.TTF'),n)
 def person(who,x,y,s,yaw=0,angle=0,exp='worry',prop='',ph=None,body=None,blink=False,voice=False,gaze=0,down=0,grip=0):
  kid=who=='ben';gran=who=='nena';bert=who=='bert'
  if body is None:body=yaw*.63

@@ -9,6 +9,7 @@ Use Python 3.12. From the repository root, run the following commands in the env
 ```sh
 python -m pip install -r requirements.txt
 python .agents/skills/pinoy-v3/restore.py
+python Sulat/anikuwento_assets.py
 python -m compileall -q Sulat
 python -c "from Sulat.Rebisado import opening5 as clip; assert len(clip.amps) == 2700 and clip.words; print('V5 data OK')"
 ```
@@ -27,27 +28,15 @@ The import check reads the timing data without rendering or contacting any servi
 
 The checked-in `Sulat/Rebisado/final.mp4` is the V4 base. Work in a disposable checkout for full renders. The comparison script expects the top-level V5 export to be absent, so use a separate destination when comparing a new cut.
 
-## Rendering on Linux
+## Music and typography
 
-The original scripts reference Windows fonts. For a preview, install Fontconfig and DejaVu fonts and run the following in a Linux shell at the repository root. It creates local font aliases in ignored directories. Substituted lettering and caption widths may differ from the Windows export.
+The [asset check](Sulat/anikuwento_assets.py) restores and verifies the full, original **Panaginip** MP3 in `assets/music/` from seven binary parts. It works offline and leaves any conflicting file untouched. The restored copy is ignored by Git. Both `sound2.py` and `sound3.py` use it automatically when run from `Sulat/`. Keep the song private. This migration does not grant publication rights.
 
-```sh
-set -e
-for base in Sulat Sulat/Rebisado; do
-    dir="$base/C:/Windows/Fonts"
-    mkdir -p "$dir"
-    for face in seguibl.ttf segoeuib.ttf segoeui.ttf georgiai.ttf LHANDW.TTF; do
-        case "$face" in
-            seguibl.ttf|segoeuib.ttf) family="DejaVu Sans:style=Bold" ;;
-            segoeui.ttf) family="DejaVu Sans" ;;
-            *) family="DejaVu Serif:style=Italic" ;;
-        esac
-        file=$(fc-match -f '%{file}' "$family")
-        test -f "$file"
-        if [ ! -e "$dir/$face" ]; then ln -s "$file" "$dir/$face"; fi
-    done
-done
-```
+For the approved 90-second mix, see [sound3.py](Sulat/sound3.py). It starts at the intro, follows Pepe's narration, lifts the music for the last letter and fades over the final two seconds. The timing and automation in that script are specific to this episode. For a new episode, adapt them to its actual recording and duration.
+
+The [bundled fonts](assets/fonts/) work without the Windows font folder. On Windows the scripts prefer installed originals. ASS captions prefer Arial Bold when available and otherwise explicitly select Liberation Sans Bold at render time. The ASS file stays unchanged. Set `ANIKUWENTO_BUNDLED_FONTS=1` for portable typography even on Windows. Check lettering and caption wrapping before export.
+
+Use FFmpeg with H.264, AAC, libass and the `ass` and `subtitles` filters. Install Fontconfig on Linux. The archival source snapshots in the skill are examples. When adapting them, use the current episode's font and caption helpers.
 
 After setup, `python Sulat/Rebisado/opening5.py` writes a preview sheet to `Sulat/Rebisado/v5test.jpg`. Check font layout before rendering. Full renders require FFmpeg with libass and H.264 support.
 
@@ -59,4 +48,4 @@ Use the source snapshots as examples. They depend on original episode inputs and
 
 ## What stays local
 
-The original music download, raw narration MP3, credentials, Windows fonts and temporary renders remain outside the repo. The processed narration, timing data, captions and mixes for this episode are included. Review new media and check for private data before committing.
+The raw narration MP3, credentials, proprietary Windows font files and temporary renders remain outside the repo. The processed narration, timing data, captions and mixes for this episode are included. Review new media and check for private data before committing.

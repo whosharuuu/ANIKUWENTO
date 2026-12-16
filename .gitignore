@@ -100,3 +100,9 @@ C:/
 # Pinoy V3 reference stills. Restored videos remain ignored.
 !/.agents/skills/pinoy-v3/references/storyboard.jpg
 !/.agents/skills/pinoy-v3/references/poses.jpg
+
+# Reviewed SIL OFL font files only. Restored MP3 remains ignored.
+!/assets/fonts/Gelasio-Italic.ttf
+!/assets/fonts/Kalam-Regular.ttf
+!/assets/fonts/LiberationSans-Bold.ttf
+!/assets/fonts/LiberationSans-Regular.ttf

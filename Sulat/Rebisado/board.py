@@ -1,5 +1,8 @@
 ﻿import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from anikuwento_assets import font_path
+
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from episode import *
 labels=[
@@ -19,7 +22,7 @@ labels=[
 (86.8,'01:26','Paglingon','Sumunod sa tingin'),
 (89.5,'01:29','Ang pirma','Huminto sa pangalan')]
 board=Image.new('RGB',(1500,2070),'#FBF0DC');dr=ImageDraw.Draw(board)
-def write(x,y,text,n,c):dr.text((x,y),text,fill=c,font=ImageFont.truetype('C:/Windows/Fonts/segoeuib.ttf',n),anchor='lt')
+def write(x,y,text,n,c):dr.text((x,y),text,fill=c,font=ImageFont.truetype(font_path('segoeuib.ttf'),n),anchor='lt')
 dr.rectangle((0,0,1500,134),fill=ink);write(39,34,'Ang Sulat ng Patay',57,cream);write(960,56,'ANIKUWENTO    /    90 SEGUNDO',29,gold)
 for i,(t,ts,title,desc) in enumerate(labels):
  x=35+288*(i%5);y=167+631*(i//5);frame=shot(round(t*30))

@@ -1,7 +1,12 @@
-﻿from PIL import Image, ImageDraw, ImageFont,ImageOps
+﻿import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anikuwento_assets import font_path, caption_filter
+
+from PIL import Image, ImageDraw, ImageFont,ImageOps
 from math import *
 from functools import lru_cache
-import random,numpy as np,sys,subprocess as sp,imageio_ffmpeg as ff,json
+import random,numpy as np,subprocess as sp,imageio_ffmpeg as ff,json
 K='#241930';F='#F5AD76';C='#FFEAC1';G='#1C6258';Y='#FFB939';M='#853F48';H='#AFA5BA'
 amp=np.load('amp.npy')
 def clamp(x):return max(0,min(x,1))
@@ -20,7 +25,7 @@ def poly(a,c,o=None,b=4):
  d.polygon([p(*z) for z in a],c)
  if o:l(a+[a[0]],o,b)
 @lru_cache(None)
-def font(n):return ImageFont.truetype('C:/Windows/Fonts/georgiai.ttf',n)
+def font(n):return ImageFont.truetype(font_path('georgiai.ttf'),n)
 def tx(x,y,a,n,c=K):d.text(p(x,y),a,font=font(round(n*S*2)),fill=c,anchor='mm')
 def env(x,y,w):
  h=w*.6
@@ -292,7 +297,7 @@ if 'test' in sys.argv:
   a.paste(shot(max(0,round((u-1.08)*30))).resize((150,266)),(150*(j%6),266*(j//6)))
  a.save('test.jpg',quality=90)
 else:
- pipe=sp.Popen([ff.get_ffmpeg_exe(),'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-i','mix.wav','-vf','ass=Sulat.ass','-c:v','libx264','-preset','veryfast','-crf','17','-threads','5','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','../Ang Sulat ng Patay.mp4'],stdin=sp.PIPE)
+ pipe=sp.Popen([ff.get_ffmpeg_exe(),'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-i','mix.wav','-vf',caption_filter('Sulat.ass'),'-c:v','libx264','-preset','veryfast','-crf','17','-threads','5','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','../Ang Sulat ng Patay.mp4'],stdin=sp.PIPE)
  for i in range(2700):
   pipe.stdin.write(shot(i).tobytes())
   if i%300==0:print(i,flush=True)
