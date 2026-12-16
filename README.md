@@ -4,17 +4,22 @@
 
 ## Start a cloud session
 
-Use Python 3.12. From the repository root, run the following commands in the environment setup or in a project virtual environment.
+For a reusable private Codex Cloud environment, select only this repository. Use Python 3.12 with venv, pip and Linux Fontconfig. Run from the checkout root during setup.
 
 ```sh
-python -m pip install -r requirements.txt
-python .agents/skills/pinoy-v3/restore.py
-python Sulat/anikuwento_assets.py
-python -m compileall -q Sulat
-python -c "from Sulat.Rebisado import opening5 as clip; assert len(clip.amps) == 2700 and clip.words; print('V5 data OK')"
+bash scripts/setup_cloud.sh
 ```
 
-The import check reads the timing data without rendering or contacting any service. No API key is required. Use a branch for changes and push the branch before switching to a fresh cloud task.
+This creates a project virtual environment, installs the dependencies and runs the [offline checks](scripts/check_cloud.py). If FFmpeg lacks a required feature, set `IMAGEIO_FFMPEG_EXE` to a compatible executable before repeating setup. No API key is needed. Leave the project private. Setup does not generate video, speech or previews.
+
+In a fresh task with the prepared environment, activate the virtual environment and repeat the checks. These restore the reference and music from tracked parts, check the bundled fonts, check FFmpeg capabilities and load the V5 timing data. If the virtual environment is absent, repeat setup first.
+
+```sh
+source .venv/bin/activate
+python scripts/check_cloud.py
+```
+
+Use a branch for changes and push the branch before switching to a fresh cloud task.
 
 ## Edit the episode
 
