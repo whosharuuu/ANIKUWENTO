@@ -8,6 +8,7 @@ Use Python 3.12. From the repository root, run the following commands in the env
 
 ```sh
 python -m pip install -r requirements.txt
+python .agents/skills/pinoy-v3/restore.py
 python -m compileall -q Sulat
 python -c "from Sulat.Rebisado import opening5 as clip; assert len(clip.amps) == 2700 and clip.words; print('V5 data OK')"
 ```
@@ -50,6 +51,12 @@ done
 
 After setup, `python Sulat/Rebisado/opening5.py` writes a preview sheet to `Sulat/Rebisado/v5test.jpg`. Check font layout before rendering. Full renders require FFmpeg with libass and H.264 support.
 
+## Pinoy V3 skill
+
+The [repository skill](.agents/skills/pinoy-v3/SKILL.md) includes the original character and animation source snapshots, storyboard layout and subtitle template. Its sole style reference is the final highlighted **Nay, Pahinga Muna**. The MP4 files are stored as lossless binary parts in `.agents/skills/pinoy-v3/references/parts/`. The setup command above joins the parts for Pepe-Reels.mp4 and checks SHA-256. It needs only Python and works offline. Repeating it verifies the existing copy. To retrieve the archival Nico test as well, add `--include-archive`. Keep that test and poses.jpg out of design decisions.
+
+Use the source snapshots as examples. They depend on original episode inputs and Windows fonts. Run episode-specific code in a separate working directory and leave the references untouched.
+
 ## What stays local
 
-The laptop's custom pinoy-v3 skill and reference video, original music download, and subtitle template live outside this project. Older audio generation scripts use some of those paths. The prebuilt timing data, subtitles and mixes are included. Ask for the reference if a new episode requires it. Credentials, raw MP3 metadata, caches, duplicate cuts, temporary renders and review sheets are excluded. Review any new media and check the staged diff for private data before committing.
+The original music download, raw narration MP3, credentials, Windows fonts and temporary renders remain outside the repo. The processed narration, timing data, captions and mixes for this episode are included. Review new media and check for private data before committing.

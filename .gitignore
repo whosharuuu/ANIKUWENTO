@@ -96,3 +96,7 @@ C:/
 !/Sulat/Panaginip-V3.wav
 !/Sulat/Panaginip-mix.wav
 !/Sulat/Rebisado/final.mp4
+
+# Pinoy V3 reference stills. Restored videos remain ignored.
+!/.agents/skills/pinoy-v3/references/storyboard.jpg
+!/.agents/skills/pinoy-v3/references/poses.jpg

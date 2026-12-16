@@ -14,7 +14,10 @@ def tm(t):return (t-min(.36,max(0,t-1.82)))/1.24 if t<4.25 else t-1.08
 w=json.loads(Path('words.json').read_text('utf-8-sig'))
 def stamp(t):
  n=round(100*t);return '0:%02d:%02d.%02d'%(n//6000,n//100%60,n%100)
-h=(Path.home()/'.codex/skills/pinoy-v3/references/highlight.ass').read_text('utf-8-sig').split('Dialogue:')[0]
+template = Path(__file__).resolve().parents[1] / '.agents/skills/pinoy-v3/references/highlight.ass'
+if not template.is_file():
+ template = Path.home()/'.codex/skills/pinoy-v3/references/highlight.ass'
+h=template.read_text('utf-8-sig').split('Dialogue:')[0]
 g=[0,3,6,10,12,16,19,23,25,28,31,32,37,39,43,44,46,50,53,55,59,61,66,71,72,75,77,80,84,86,90,93,97,101,105,109,113,115,117,122,125,128,131,134,138,142,147,151,154,157,160,162,167,169,173,174,179,184,188,190,193,198,203,206,207,210,214,219,222,226,228]
 for a,b in zip(g,g[1:]):
  words=[x['text'] for x in w[a:b]]

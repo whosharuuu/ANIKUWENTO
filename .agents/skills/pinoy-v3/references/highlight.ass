@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Arial,73,&H00FFFFFF,&H00FFFFFF,&H001D1220,&H550D0819,-1,0,0,0,100,100,0,0,1,5,2,2,72,72,345,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.94,0:00:00.97,Main,,0,0,0,,Pauwi na si Nico
+Dialogue: 0,0:00:00.97,0:00:01.41,Main,,0,0,0,,{\1c&H00E0FF&}Pauwi{\1c&HFFFFFF&} na si Nico
+Dialogue: 0,0:00:01.41,0:00:01.55,Main,,0,0,0,,Pauwi {\1c&H00E0FF&}na{\1c&HFFFFFF&} si Nico
+Dialogue: 0,0:00:01.55,0:00:01.72,Main,,0,0,0,,Pauwi na {\1c&H00E0FF&}si{\1c&HFFFFFF&} Nico
+Dialogue: 0,0:00:01.72,0:00:02.18,Main,,0,0,0,,Pauwi na si {\1c&H00E0FF&}Nico{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.18,0:00:02.34,Main,,0,0,0,,{\1c&H00E0FF&}nang{\1c&HFFFFFF&} makita\Nniya si Nanay.
+Dialogue: 0,0:00:02.34,0:00:02.82,Main,,0,0,0,,nang {\1c&H00E0FF&}makita{\1c&HFFFFFF&}\Nniya si Nanay.
+Dialogue: 0,0:00:02.82,0:00:03.00,Main,,0,0,0,,nang makita\N{\1c&H00E0FF&}niya{\1c&HFFFFFF&} si Nanay.
+Dialogue: 0,0:00:03.00,0:00:03.17,Main,,0,0,0,,nang makita\Nniya {\1c&H00E0FF&}si{\1c&HFFFFFF&} Nanay.
+Dialogue: 0,0:00:03.17,0:00:03.71,Main,,0,0,0,,nang makita\Nniya si {\1c&H00E0FF&}Nanay.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.71,0:00:03.92,Main,,0,0,0,,nang makita\Nniya si Nanay.
+Dialogue: 0,0:00:04.19,0:00:04.25,Main,,0,0,0,,Pagod na pagod,
+Dialogue: 0,0:00:04.25,0:00:04.73,Main,,0,0,0,,{\1c&H00E0FF&}Pagod{\1c&HFFFFFF&} na pagod,
+Dialogue: 0,0:00:04.73,0:00:04.91,Main,,0,0,0,,Pagod {\1c&H00E0FF&}na{\1c&HFFFFFF&} pagod,
+Dialogue: 0,0:00:04.91,0:00:05.48,Main,,0,0,0,,Pagod na {\1c&H00E0FF&}pagod,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.48,0:00:05.77,Main,,0,0,0,,Pagod na pagod,
+Dialogue: 0,0:00:05.86,0:00:05.91,Main,,0,0,0,,pero may dala\Npang labahin.
+Dialogue: 0,0:00:05.91,0:00:06.43,Main,,0,0,0,,{\1c&H00E0FF&}pero{\1c&HFFFFFF&} may dala\Npang labahin.
+Dialogue: 0,0:00:06.43,0:00:06.57,Main,,0,0,0,,pero {\1c&H00E0FF&}may{\1c&HFFFFFF&} dala\Npang labahin.
+Dialogue: 0,0:00:06.57,0:00:06.82,Main,,0,0,0,,pero may {\1c&H00E0FF&}dala{\1c&HFFFFFF&}\Npang labahin.
+Dialogue: 0,0:00:06.82,0:00:07.03,Main,,0,0,0,,pero may dala\N{\1c&H00E0FF&}pang{\1c&HFFFFFF&} labahin.
+Dialogue: 0,0:00:07.03,0:00:07.72,Main,,0,0,0,,pero may dala\Npang {\1c&H00E0FF&}labahin.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:07.72,0:00:07.99,Main,,0,0,0,,pero may dala\Npang labahin.
+Dialogue: 0,0:00:08.18,0:00:08.25,Main,,0,0,0,,Tahimik siyang\Nlumapit.
+Dialogue: 0,0:00:08.25,0:00:08.72,Main,,0,0,0,,{\1c&H00E0FF&}Tahimik{\1c&HFFFFFF&} siyang\Nlumapit.
+Dialogue: 0,0:00:08.72,0:00:08.96,Main,,0,0,0,,Tahimik {\1c&H00E0FF&}siyang{\1c&HFFFFFF&}\Nlumapit.
+Dialogue: 0,0:00:08.96,0:00:09.48,Main,,0,0,0,,Tahimik siyang\N{\1c&H00E0FF&}lumapit.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:09.48,0:00:09.84,Main,,0,0,0,,Tahimik siyang\Nlumapit.
+Dialogue: 0,0:00:10.18,0:00:10.26,Main,,0,0,0,,“Nay,
+Dialogue: 0,0:00:10.26,0:00:10.69,Main,,0,0,0,,{\1c&H00E0FF&}“Nay,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:10.69,0:00:10.94,Main,,0,0,0,,“Nay,
+Dialogue: 0,0:00:10.94,0:00:11.01,Main,,0,0,0,,ako na po.
+Dialogue: 0,0:00:11.01,0:00:11.29,Main,,0,0,0,,{\1c&H00E0FF&}ako{\1c&HFFFFFF&} na po.
+Dialogue: 0,0:00:11.29,0:00:11.41,Main,,0,0,0,,ako {\1c&H00E0FF&}na{\1c&HFFFFFF&} po.
+Dialogue: 0,0:00:11.41,0:00:11.71,Main,,0,0,0,,ako na {\1c&H00E0FF&}po.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.71,0:00:11.94,Main,,0,0,0,,ako na po.
+Dialogue: 0,0:00:11.94,0:00:12.02,Main,,0,0,0,,Pahinga ka muna.”
+Dialogue: 0,0:00:12.02,0:00:12.40,Main,,0,0,0,,{\1c&H00E0FF&}Pahinga{\1c&HFFFFFF&} ka muna.”
+Dialogue: 0,0:00:12.40,0:00:12.53,Main,,0,0,0,,Pahinga {\1c&H00E0FF&}ka{\1c&HFFFFFF&} muna.”
+Dialogue: 0,0:00:12.53,0:00:12.96,Main,,0,0,0,,Pahinga ka {\1c&H00E0FF&}muna.”{\1c&HFFFFFF&}
+Dialogue: 0,0:00:12.96,0:00:13.44,Main,,0,0,0,,Pahinga ka muna.”
