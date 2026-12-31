@@ -1,0 +1,1970 @@
+[
+  {
+    "text": "Manang…",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.72,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "puwede",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.52,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "ko",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.6,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.68,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "lang",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "po",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.0,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "bang",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.24,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "hingin",
+    "type": "word",
+    "start": 2.28,
+    "end": 2.56,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "’yung",
+    "type": "word",
+    "start": 2.6,
+    "end": 2.68,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 2.72,
+    "end": 3.04,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "nalaglag",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.76,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 3.8,
+    "end": 3.84,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "talulot",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.32,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "ng",
+    "type": "word",
+    "start": 4.36,
+    "end": 4.4,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "rosas?",
+    "type": "word",
+    "start": 4.48,
+    "end": 5.104,
+    "role": "B",
+    "line": 1
+  },
+  {
+    "text": "Bakit",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.6,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "naman,",
+    "type": "word",
+    "start": 5.68,
+    "end": 6.027,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "Tatang?",
+    "type": "word",
+    "start": 6.053,
+    "end": 6.64,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "Para",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.2,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "kanino",
+    "type": "word",
+    "start": 7.28,
+    "end": 7.6,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "ba",
+    "type": "word",
+    "start": 7.64,
+    "end": 7.68,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "’yan?",
+    "type": "word",
+    "start": 7.72,
+    "end": 8.08,
+    "role": "T",
+    "line": 2
+  },
+  {
+    "text": "Para",
+    "type": "word",
+    "start": 8.592,
+    "end": 8.64,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 8.72,
+    "end": 8.8,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "asawa",
+    "type": "word",
+    "start": 8.88,
+    "end": 9.2,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "ko.",
+    "type": "word",
+    "start": 9.36,
+    "end": 9.72,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "Anniversary",
+    "type": "word",
+    "start": 9.92,
+    "end": 10.48,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "kasi",
+    "type": "word",
+    "start": 10.52,
+    "end": 10.72,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "namin",
+    "type": "word",
+    "start": 10.76,
+    "end": 11.04,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "ngayon.",
+    "type": "word",
+    "start": 11.08,
+    "end": 11.52,
+    "role": "B",
+    "line": 3
+  },
+  {
+    "text": "Dahan-dahang",
+    "type": "word",
+    "start": 12.074,
+    "end": 12.8,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "binuksan",
+    "type": "word",
+    "start": 12.88,
+    "end": 13.28,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "ni",
+    "type": "word",
+    "start": 13.32,
+    "end": 13.36,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "Mang",
+    "type": "word",
+    "start": 13.44,
+    "end": 13.6,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "Ben",
+    "type": "word",
+    "start": 13.68,
+    "end": 13.84,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 13.92,
+    "end": 14.08,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "palad",
+    "type": "word",
+    "start": 14.16,
+    "end": 14.4,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "niya.",
+    "type": "word",
+    "start": 14.48,
+    "end": 15.28,
+    "role": "N",
+    "line": 4
+  },
+  {
+    "text": "Dalawang",
+    "type": "word",
+    "start": 15.36,
+    "end": 15.68,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "limang",
+    "type": "word",
+    "start": 15.76,
+    "end": 16.0,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "piso",
+    "type": "word",
+    "start": 16.04,
+    "end": 16.48,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "at",
+    "type": "word",
+    "start": 16.64,
+    "end": 16.8,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "isang",
+    "type": "word",
+    "start": 16.88,
+    "end": 17.04,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "resibo",
+    "type": "word",
+    "start": 17.16,
+    "end": 17.6,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "mula",
+    "type": "word",
+    "start": 17.64,
+    "end": 17.84,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 17.92,
+    "end": 18.0,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "botika.",
+    "type": "word",
+    "start": 18.08,
+    "end": 18.56,
+    "role": "N",
+    "line": 5
+  },
+  {
+    "text": "Pasensiya",
+    "type": "word",
+    "start": 19.097,
+    "end": 19.4,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 19.44,
+    "end": 19.52,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "po.",
+    "type": "word",
+    "start": 19.6,
+    "end": 20.04,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "Naubos",
+    "type": "word",
+    "start": 20.24,
+    "end": 20.64,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "kasi",
+    "type": "word",
+    "start": 20.693,
+    "end": 20.8,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 20.88,
+    "end": 20.96,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "gamot",
+    "type": "word",
+    "start": 21.04,
+    "end": 21.28,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "niya",
+    "type": "word",
+    "start": 21.307,
+    "end": 21.36,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "’yung",
+    "type": "word",
+    "start": 21.4,
+    "end": 21.52,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "pera",
+    "type": "word",
+    "start": 21.64,
+    "end": 21.8,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "ko.",
+    "type": "word",
+    "start": 21.84,
+    "end": 22.28,
+    "role": "B",
+    "line": 6
+  },
+  {
+    "text": "Napatingin",
+    "type": "word",
+    "start": 22.56,
+    "end": 23.04,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 23.12,
+    "end": 23.2,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "tindera",
+    "type": "word",
+    "start": 23.24,
+    "end": 23.76,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 23.84,
+    "end": 23.92,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "nanginginig",
+    "type": "word",
+    "start": 24.0,
+    "end": 24.56,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 24.6,
+    "end": 24.64,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "kamay",
+    "type": "word",
+    "start": 24.72,
+    "end": 24.96,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "ng",
+    "type": "word",
+    "start": 25.04,
+    "end": 25.12,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "matanda.",
+    "type": "word",
+    "start": 25.2,
+    "end": 25.92,
+    "role": "N",
+    "line": 7
+  },
+  {
+    "text": "Limampung",
+    "type": "word",
+    "start": 26.16,
+    "end": 26.64,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "taon",
+    "type": "word",
+    "start": 26.72,
+    "end": 26.88,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 26.96,
+    "end": 27.12,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 27.2,
+    "end": 27.28,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "nakalipas",
+    "type": "word",
+    "start": 27.36,
+    "end": 28.0,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "nang",
+    "type": "word",
+    "start": 28.04,
+    "end": 28.16,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "ikasal",
+    "type": "word",
+    "start": 28.24,
+    "end": 28.56,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "sina",
+    "type": "word",
+    "start": 28.64,
+    "end": 28.88,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "Ben",
+    "type": "word",
+    "start": 29.0,
+    "end": 29.12,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "at",
+    "type": "word",
+    "start": 29.2,
+    "end": 29.36,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "Rosa",
+    "type": "word",
+    "start": 29.4,
+    "end": 29.76,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 29.84,
+    "end": 29.92,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "munisipyo.",
+    "type": "word",
+    "start": 30.0,
+    "end": 30.64,
+    "role": "N",
+    "line": 8
+  },
+  {
+    "text": "Walang",
+    "type": "word",
+    "start": 31.04,
+    "end": 31.28,
+    "role": "N",
+    "line": 9
+  },
+  {
+    "text": "handaan.",
+    "type": "word",
+    "start": 31.32,
+    "end": 32.12,
+    "role": "N",
+    "line": 9
+  },
+  {
+    "text": "Kahit",
+    "type": "word",
+    "start": 32.32,
+    "end": 32.56,
+    "role": "N",
+    "line": 9
+  },
+  {
+    "text": "bulaklak,",
+    "type": "word",
+    "start": 32.64,
+    "end": 33.52,
+    "role": "N",
+    "line": 9
+  },
+  {
+    "text": "wala.",
+    "type": "word",
+    "start": 33.56,
+    "end": 33.92,
+    "role": "N",
+    "line": 9
+  },
+  {
+    "text": "Bago",
+    "type": "word",
+    "start": 34.32,
+    "end": 34.56,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "sila",
+    "type": "word",
+    "start": 34.6,
+    "end": 34.8,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "umuwi,",
+    "type": "word",
+    "start": 34.92,
+    "end": 35.52,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "may",
+    "type": "word",
+    "start": 35.6,
+    "end": 35.68,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "ibinulong",
+    "type": "word",
+    "start": 35.76,
+    "end": 36.16,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 36.24,
+    "end": 36.32,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "Ben.",
+    "type": "word",
+    "start": 36.4,
+    "end": 36.72,
+    "role": "N",
+    "line": 10
+  },
+  {
+    "text": "Mahal,",
+    "type": "word",
+    "start": 37.32,
+    "end": 37.8,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "kapag",
+    "type": "word",
+    "start": 38.0,
+    "end": 38.24,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "limampung",
+    "type": "word",
+    "start": 38.32,
+    "end": 38.72,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "taon",
+    "type": "word",
+    "start": 38.8,
+    "end": 39.04,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 39.08,
+    "end": 39.12,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "tayong",
+    "type": "word",
+    "start": 39.16,
+    "end": 39.44,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "kasal,",
+    "type": "word",
+    "start": 39.52,
+    "end": 40.16,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "pakakasalan",
+    "type": "word",
+    "start": 40.28,
+    "end": 40.88,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "kita",
+    "type": "word",
+    "start": 40.92,
+    "end": 41.12,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "ulit.",
+    "type": "word",
+    "start": 41.2,
+    "end": 41.84,
+    "role": "B",
+    "line": 11
+  },
+  {
+    "text": "Sisiguraduhin",
+    "type": "word",
+    "start": 41.88,
+    "end": 42.64,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "kong",
+    "type": "word",
+    "start": 42.72,
+    "end": 42.88,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "puro",
+    "type": "word",
+    "start": 43.04,
+    "end": 43.36,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "rosas",
+    "type": "word",
+    "start": 43.52,
+    "end": 43.84,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 43.92,
+    "end": 44.0,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "lalakaran",
+    "type": "word",
+    "start": 44.04,
+    "end": 44.56,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "mo.",
+    "type": "word",
+    "start": 44.64,
+    "end": 45.0,
+    "role": "B",
+    "line": 12
+  },
+  {
+    "text": "Lumipas",
+    "type": "word",
+    "start": 45.404,
+    "end": 45.76,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 45.84,
+    "end": 45.92,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 45.96,
+    "end": 46.16,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "taon.",
+    "type": "word",
+    "start": 46.24,
+    "end": 46.76,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "Nagkarpintero",
+    "type": "word",
+    "start": 46.96,
+    "end": 47.76,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 47.8,
+    "end": 47.84,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "Ben.",
+    "type": "word",
+    "start": 47.92,
+    "end": 48.64,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 48.72,
+    "end": 48.8,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "Rosa",
+    "type": "word",
+    "start": 48.84,
+    "end": 49.2,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 49.28,
+    "end": 49.36,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "nag-alaga",
+    "type": "word",
+    "start": 49.4,
+    "end": 49.92,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 50.0,
+    "end": 50.08,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 50.12,
+    "end": 50.32,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "bata.",
+    "type": "word",
+    "start": 50.453,
+    "end": 51.12,
+    "role": "N",
+    "line": 13
+  },
+  {
+    "text": "Sabay",
+    "type": "word",
+    "start": 51.24,
+    "end": 51.44,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "nilang",
+    "type": "word",
+    "start": 51.52,
+    "end": 51.76,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "hinarap",
+    "type": "word",
+    "start": 51.84,
+    "end": 52.16,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 52.24,
+    "end": 52.4,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "hirap",
+    "type": "word",
+    "start": 52.52,
+    "end": 52.8,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "ng",
+    "type": "word",
+    "start": 52.88,
+    "end": 52.96,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "buhay,",
+    "type": "word",
+    "start": 53.0,
+    "end": 53.68,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "hanggang",
+    "type": "word",
+    "start": 53.76,
+    "end": 54.08,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 54.16,
+    "end": 54.24,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "pumuti",
+    "type": "word",
+    "start": 54.293,
+    "end": 54.72,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 54.8,
+    "end": 54.88,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "buhok",
+    "type": "word",
+    "start": 54.92,
+    "end": 55.12,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "nila.",
+    "type": "word",
+    "start": 55.2,
+    "end": 55.72,
+    "role": "N",
+    "line": 14
+  },
+  {
+    "text": "Nang",
+    "type": "word",
+    "start": 55.92,
+    "end": 56.08,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "magkasakit",
+    "type": "word",
+    "start": 56.16,
+    "end": 56.56,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 56.64,
+    "end": 56.72,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "Rosa,",
+    "type": "word",
+    "start": 56.76,
+    "end": 57.44,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "unti-unti",
+    "type": "word",
+    "start": 57.56,
+    "end": 58.08,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "siyang",
+    "type": "word",
+    "start": 58.12,
+    "end": 58.24,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "nawalan",
+    "type": "word",
+    "start": 58.32,
+    "end": 58.72,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "ng",
+    "type": "word",
+    "start": 58.8,
+    "end": 58.88,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "kakayahang",
+    "type": "word",
+    "start": 58.933,
+    "end": 59.36,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "maglakad.",
+    "type": "word",
+    "start": 59.44,
+    "end": 60.4,
+    "role": "N",
+    "line": 15
+  },
+  {
+    "text": "Pag-uwi",
+    "type": "word",
+    "start": 60.48,
+    "end": 60.8,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "ni",
+    "type": "word",
+    "start": 60.88,
+    "end": 60.96,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "Ben,",
+    "type": "word",
+    "start": 61.12,
+    "end": 61.52,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "mahimbing",
+    "type": "word",
+    "start": 61.6,
+    "end": 62.16,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 62.24,
+    "end": 62.32,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "tulog",
+    "type": "word",
+    "start": 62.4,
+    "end": 62.72,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "ng",
+    "type": "word",
+    "start": 62.8,
+    "end": 62.88,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "asawa",
+    "type": "word",
+    "start": 62.96,
+    "end": 63.28,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "niya.",
+    "type": "word",
+    "start": 63.32,
+    "end": 63.92,
+    "role": "N",
+    "line": 16
+  },
+  {
+    "text": "Isa-isa",
+    "type": "word",
+    "start": 64.0,
+    "end": 64.32,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "niyang",
+    "type": "word",
+    "start": 64.4,
+    "end": 64.48,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "inilatag",
+    "type": "word",
+    "start": 64.56,
+    "end": 65.2,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 65.24,
+    "end": 65.28,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 65.36,
+    "end": 65.52,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "talulot",
+    "type": "word",
+    "start": 65.64,
+    "end": 66.16,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "mula",
+    "type": "word",
+    "start": 66.2,
+    "end": 66.4,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 66.48,
+    "end": 66.56,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "pintuan",
+    "type": "word",
+    "start": 66.6,
+    "end": 67.2,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "hanggang",
+    "type": "word",
+    "start": 67.28,
+    "end": 67.6,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 67.64,
+    "end": 67.68,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "kama.",
+    "type": "word",
+    "start": 67.76,
+    "end": 68.56,
+    "role": "N",
+    "line": 17
+  },
+  {
+    "text": "Saka",
+    "type": "word",
+    "start": 68.6,
+    "end": 68.8,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "niya",
+    "type": "word",
+    "start": 68.88,
+    "end": 68.96,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "isinuot",
+    "type": "word",
+    "start": 69.12,
+    "end": 69.52,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 69.6,
+    "end": 69.68,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "lumang",
+    "type": "word",
+    "start": 69.72,
+    "end": 70.0,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "barong",
+    "type": "word",
+    "start": 70.08,
+    "end": 70.4,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 70.48,
+    "end": 70.56,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "suot",
+    "type": "word",
+    "start": 70.64,
+    "end": 70.8,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "niya",
+    "type": "word",
+    "start": 70.88,
+    "end": 71.04,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "noong",
+    "type": "word",
+    "start": 71.12,
+    "end": 71.28,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "kasal",
+    "type": "word",
+    "start": 71.36,
+    "end": 71.6,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "nila.",
+    "type": "word",
+    "start": 71.72,
+    "end": 72.4,
+    "role": "N",
+    "line": 18
+  },
+  {
+    "text": "Rosa…",
+    "type": "word",
+    "start": 72.48,
+    "end": 73.52,
+    "role": "B",
+    "line": 19
+  },
+  {
+    "text": "mahal,",
+    "type": "word",
+    "start": 73.64,
+    "end": 74.4,
+    "role": "B",
+    "line": 19
+  },
+  {
+    "text": "gising",
+    "type": "word",
+    "start": 74.48,
+    "end": 74.8,
+    "role": "B",
+    "line": 19
+  },
+  {
+    "text": "na.",
+    "type": "word",
+    "start": 74.92,
+    "end": 75.12,
+    "role": "B",
+    "line": 19
+  },
+  {
+    "text": "Pagmulat",
+    "type": "word",
+    "start": 75.726,
+    "end": 76.0,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "ni",
+    "type": "word",
+    "start": 76.08,
+    "end": 76.16,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "Rosa,",
+    "type": "word",
+    "start": 76.2,
+    "end": 76.88,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "nakita",
+    "type": "word",
+    "start": 77.0,
+    "end": 77.28,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "niya",
+    "type": "word",
+    "start": 77.36,
+    "end": 77.44,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 77.52,
+    "end": 77.6,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 77.64,
+    "end": 77.84,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "talulot",
+    "type": "word",
+    "start": 77.92,
+    "end": 78.4,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "at",
+    "type": "word",
+    "start": 78.48,
+    "end": 78.64,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 78.72,
+    "end": 78.8,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "Ben",
+    "type": "word",
+    "start": 78.92,
+    "end": 79.04,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 79.12,
+    "end": 79.2,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "may",
+    "type": "word",
+    "start": 79.28,
+    "end": 79.36,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "pintuan.",
+    "type": "word",
+    "start": 79.44,
+    "end": 80.2,
+    "role": "N",
+    "line": 20
+  },
+  {
+    "text": "Ben…",
+    "type": "word",
+    "start": 80.827,
+    "end": 81.36,
+    "role": "R",
+    "line": 21
+  },
+  {
+    "text": "naalala",
+    "type": "word",
+    "start": 81.44,
+    "end": 81.92,
+    "role": "R",
+    "line": 21
+  },
+  {
+    "text": "mo",
+    "type": "word",
+    "start": 82.0,
+    "end": 82.08,
+    "role": "R",
+    "line": 21
+  },
+  {
+    "text": "pa",
+    "type": "word",
+    "start": 82.16,
+    "end": 82.24,
+    "role": "R",
+    "line": 21
+  },
+  {
+    "text": "pala?",
+    "type": "word",
+    "start": 82.28,
+    "end": 82.88,
+    "role": "R",
+    "line": 21
+  },
+  {
+    "text": "Paano",
+    "type": "word",
+    "start": 83.168,
+    "end": 83.36,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "ko",
+    "type": "word",
+    "start": 83.44,
+    "end": 83.52,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "makakalimutan?",
+    "type": "word",
+    "start": 83.6,
+    "end": 84.88,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "Pangako",
+    "type": "word",
+    "start": 84.933,
+    "end": 85.28,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "ko",
+    "type": "word",
+    "start": 85.36,
+    "end": 85.44,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "’yan",
+    "type": "word",
+    "start": 85.493,
+    "end": 85.6,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 85.68,
+    "end": 85.76,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "pinakamagandang",
+    "type": "word",
+    "start": 85.84,
+    "end": 86.64,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "babaeng",
+    "type": "word",
+    "start": 86.72,
+    "end": 87.12,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "nakilala",
+    "type": "word",
+    "start": 87.2,
+    "end": 87.68,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "ko.",
+    "type": "word",
+    "start": 87.76,
+    "end": 88.24,
+    "role": "B",
+    "line": 22
+  },
+  {
+    "text": "Napaluha",
+    "type": "word",
+    "start": 88.32,
+    "end": 88.8,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 88.88,
+    "end": 89.04,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "Rosa",
+    "type": "word",
+    "start": 89.08,
+    "end": 89.44,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "habang",
+    "type": "word",
+    "start": 89.6,
+    "end": 89.84,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "nakatingin",
+    "type": "word",
+    "start": 89.92,
+    "end": 90.4,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 90.44,
+    "end": 90.48,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "mga",
+    "type": "word",
+    "start": 90.56,
+    "end": 90.8,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "paa",
+    "type": "word",
+    "start": 90.853,
+    "end": 90.96,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "niya.",
+    "type": "word",
+    "start": 91.04,
+    "end": 91.28,
+    "role": "N",
+    "line": 23
+  },
+  {
+    "text": "Pero",
+    "type": "word",
+    "start": 91.673,
+    "end": 91.92,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "Ben…",
+    "type": "word",
+    "start": 92.0,
+    "end": 92.88,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "paano",
+    "type": "word",
+    "start": 92.96,
+    "end": 93.36,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "’yan?",
+    "type": "word",
+    "start": 93.493,
+    "end": 93.96,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "Hindi",
+    "type": "word",
+    "start": 94.16,
+    "end": 94.48,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 94.56,
+    "end": 94.64,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "ako",
+    "type": "word",
+    "start": 94.72,
+    "end": 94.8,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "makakalakad",
+    "type": "word",
+    "start": 94.88,
+    "end": 95.6,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "papunta",
+    "type": "word",
+    "start": 95.653,
+    "end": 96.0,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "sa’yo.",
+    "type": "word",
+    "start": 96.08,
+    "end": 96.64,
+    "role": "R",
+    "line": 24
+  },
+  {
+    "text": "Noong",
+    "type": "word",
+    "start": 96.88,
+    "end": 97.12,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "una",
+    "type": "word",
+    "start": 97.24,
+    "end": 97.36,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "tayong",
+    "type": "word",
+    "start": 97.44,
+    "end": 97.68,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "ikinasal,",
+    "type": "word",
+    "start": 97.72,
+    "end": 98.64,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "ikaw",
+    "type": "word",
+    "start": 98.72,
+    "end": 99.04,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "ang",
+    "type": "word",
+    "start": 99.12,
+    "end": 99.2,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "naglakad",
+    "type": "word",
+    "start": 99.253,
+    "end": 99.68,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "papunta",
+    "type": "word",
+    "start": 99.733,
+    "end": 100.0,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "sa",
+    "type": "word",
+    "start": 100.08,
+    "end": 100.16,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "akin.",
+    "type": "word",
+    "start": 100.36,
+    "end": 100.96,
+    "role": "B",
+    "line": 25
+  },
+  {
+    "text": "Ngayon,",
+    "type": "word",
+    "start": 101.03,
+    "end": 101.6,
+    "role": "B",
+    "line": 26
+  },
+  {
+    "text": "mahal…",
+    "type": "word",
+    "start": 101.76,
+    "end": 102.56,
+    "role": "B",
+    "line": 26
+  },
+  {
+    "text": "ako",
+    "type": "word",
+    "start": 102.64,
+    "end": 102.72,
+    "role": "B",
+    "line": 26
+  },
+  {
+    "text": "naman.",
+    "type": "word",
+    "start": 102.8,
+    "end": 103.392,
+    "role": "B",
+    "line": 26
+  }
+]
