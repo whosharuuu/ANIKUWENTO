@@ -1,0 +1,114 @@
+1
+00:00:00,000 --> 00:00:02,100
+This jeepney’s
+going forward.
+
+2
+00:00:02,100 --> 00:00:03,300
+So why do
+its wheels
+
+3
+00:00:03,300 --> 00:00:04,970
+look like they’re
+spinning backward?
+
+4
+00:00:06,650 --> 00:00:07,940
+Freeze the video.
+
+5
+00:00:07,960 --> 00:00:09,230
+Count the spokes.
+
+6
+00:00:09,240 --> 00:00:10,000
+Twelve.
+
+7
+00:00:10,000 --> 00:00:11,790
+All 30 degrees apart.
+
+8
+00:00:11,940 --> 00:00:13,560
+Now, put a red dot
+
+9
+00:00:13,560 --> 00:00:14,890
+on the top one.
+
+10
+00:00:15,000 --> 00:00:16,560
+Between these
+two frames,
+
+11
+00:00:16,560 --> 00:00:17,490
+the wheel turns
+
+12
+00:00:17,490 --> 00:00:19,220
+26 degrees forward.
+
+13
+00:00:19,300 --> 00:00:21,790
+But look where the
+next spoke lands.
+
+14
+00:00:21,910 --> 00:00:23,990
+Just 4 degrees
+behind the top!
+
+15
+00:00:24,370 --> 00:00:25,530
+Hide the dot,
+
+16
+00:00:25,530 --> 00:00:26,520
+and your brain
+
+17
+00:00:26,520 --> 00:00:28,230
+follows the
+closest match.
+
+18
+00:00:28,230 --> 00:00:29,200
+Backward.
+
+19
+00:00:29,380 --> 00:00:31,140
+That’s the
+wagon-wheel effect.
+
+20
+00:00:31,480 --> 00:00:33,330
+Now, what if it turns
+
+21
+00:00:33,330 --> 00:00:35,800
+exactly 30 degrees
+between frames?
+
+22
+00:00:35,960 --> 00:00:37,910
+Every spoke takes
+the place
+
+23
+00:00:37,910 --> 00:00:39,470
+of the one ahead.
+
+24
+00:00:39,600 --> 00:00:41,030
+The wheel
+looks frozen.
+
+25
+00:00:41,150 --> 00:00:42,110
+Watch the dot.
+
+26
+00:00:42,110 --> 00:00:43,520
+Still moving!
